@@ -188,6 +188,12 @@ def short_cite(src: dict, compact_year: bool = False) -> str:
     yr_fmt = f"’{yr[-2:]}{sfx}" if (compact_year and len(yr) == 4) else f"({yr}{sfx})"
     if authors.startswith("ERA Forum"):
         return f"ERA Forum {yr_fmt}"
+    if authors.startswith("Springer Nature"):
+        return f"Springer Nature {yr_fmt}"
+    if authors.startswith("EDP Sciences"):
+        return f"EDP Sciences {yr_fmt}"
+    if authors.startswith("Royal Society"):
+        return f"Royal Society {yr_fmt}"
     if authors.startswith("American Journal of Political Science"):
         return f"AJPS Editors {yr_fmt}"
     if authors.lower() == "editorial":
@@ -1904,7 +1910,7 @@ footer.foot {{
       </div>
       <div class="prov-card">
         <h3>How to cite</h3>
-        <p>Liegertová M. <em>Publishing Under AI (2025–2026)</em>. Version 1.2, 2026. https://michalie.github.io/publishing-under-ai/</p>
+        <p>Liegertová M. <em>Publishing Under AI (2025–2026)</em>. Version 1.3, 2026. https://michalie.github.io/publishing-under-ai/</p>
       </div>
     </div>
   </section>
@@ -2107,7 +2113,7 @@ document.addEventListener('keydown', (e) => {{
     n_2025_2026 = sum(1 for s in sources if int(s.get("year", 0)) >= 2025)
     export_payload = {
         "title": "Publishing Under AI (2025–2026)",
-        "version": "1.2",
+        "version": "1.3",
         "position_scale": "-2 argues for pole_a (the more cautious side: keep or tighten human control); +2 argues for pole_b (lets AI in or opens up the system); ±1 leans that way or mainly supplies evidence for it; 0 addresses the question without taking a side.",
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "counts": {

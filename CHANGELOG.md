@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.3 — 2 December 2026
+
+- 26 new sources (194 in total), each added after its full text was read:
+  - Writing and disclosure: engineering prose across 1.8 million articles; AI statements in 97,916 medical articles and the share that comes from one publisher's journals; detector results and disclosures for 300 manuscripts submitted to Annals of Neurology; what disclosure statements at ICLR and EMNLP say, set against what researchers expect; LLM traces in US grant abstracts; first-year writers of letters to the editor in PubMed.
+  - Citations: hand-checked references at ACL venues; a preprint that withdrew its own 17% rate of unresolved citations.
+  - Peer review: version drift in LLM reviewers; overlap between reviewers of the same paper; AI reviewers and AI-use statements; confident wording and LLM scores; hidden watermarks for catching LLM-written reviews; fabricated agent papers scored by LLM reviewers.
+  - Integrity and audit: formulaic NHANES papers (2025); misattributed numbers in agent-written papers; LLM-agent reanalysis of 180 social-science studies.
+  - Policies and announcements: the ICMJE's January 2026 section on AI; the Royal Society's journal AI policy (25 November 2026); JCI and JCI Insight; the JKMS account of the October 2026 ICMJE meeting; submission limits at ICLR 2027 and ACL Rolling Review; the submission pause at ESAIM: Probability and Statistics; detector-based desk rejections in the NeurIPS position paper track; the announced Springer Nature and Google DeepMind prototype of a reviewer assistant.
+- Measured shifts SW3, SW4, SW6, SW7 and SW8 extended with the new evidence. The SW4 headline now dates the 0.1% figure; other headlines unchanged.
+- Proposed models: M1, M2, M3, M4, M6 and M7 list new pilots, failure modes or evaluations.
+- Keuper's prompt-injection study now cites the published ICPR 2026 chapter (10.1007/978-3-032-31335-5_9); its label changes from Keuper ’25 to Keuper ’26, it is now listed as a published study dated 4 August 2026, and its summary and quote still follow the arXiv version.
+- The Into the Unknown record and SW8 now mention the re-analysis by Alfaqeeh et al.
+- Labels: Lu et al. and Jarrett et al. (2026) now carry a, b; Springer Nature, EDP Sciences and Royal Society have their own labels.
+
 ## 1.2 — 20 November 2026
 
 - 27 new sources (168 in total), each added after its full text was read:
