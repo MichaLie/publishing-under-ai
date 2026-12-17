@@ -7,16 +7,29 @@
   stage: peer_review
   maturity: one_large_trial_plus_proposals
   examples:
-    - ICLR 2025 / Nature Machine Intelligence randomized trial (~20,000 human reviews offered optional LLM feedback)
-    - EMBO / Review Commons + qed author-centric pre-submission self-check survey and pilot (2026)
-    - Nature Biotechnology "Reviewer 4" proposal, JAMA Network's stated plan to explore "driver-assistance" hybrid strategies, & OpenAI Prism Paper Review workflow (2025–2026)
-    - Clinical-trial methodological error screeners tested on inserted RCT flaws (Brian et al. 2026 preprint)
-    - Springer Nature and Google DeepMind prototype of an AI assistant for peer reviewers, under test (announced 26 October 2026)
-    - Journal of Korean Medical Science closed, journal-run system that checks references during peer review, in development (Yoo 2026)
-  mechanism: Manuscripts stay under human editorial accountability while bounded AI tools run consistency, statistical, and reporting checks — either upstream for authors before submission or alongside human referees as a non-voting technical report and review-specificity coach.
+  - ICLR 2025 / Nature Machine Intelligence randomized trial (~20,000 human reviews offered optional LLM feedback)
+  - EMBO / Review Commons + qed author-centric pre-submission self-check survey and pilot (2026)
+  - Nature Biotechnology "Reviewer 4" proposal, JAMA Network's stated plan to explore "driver-assistance" hybrid strategies, & OpenAI Prism Paper Review workflow
+    (2025–2026)
+  - Clinical-trial methodological error screeners tested on inserted RCT flaws (Brian et al. 2026 preprint)
+  - Springer Nature and Google DeepMind prototype of an AI assistant for peer reviewers, under test (announced 26 October 2026)
+  - Journal of Korean Medical Science closed, journal-run system that checks references during peer review, in development (Yoo 2026)
+  - 'ICML 2027: one rule for all reviewers, allowing privacy-compliant language models for understanding papers and polishing reviews and barring delegated judgment
+    (announced November 2026)'
+  - 'London Mathematical Society journals (December 2026): reviewers and editors may use AI tools on a manuscript if the tool''s terms rule out training on it; AI
+    may not make the overall assessment, and authors who used no AI may choose a fully human review'
+  mechanism: Manuscripts stay under human editorial accountability while bounded AI tools run consistency, statistical, and reporting checks — either upstream for
+    authors before submission or alongside human referees as a non-voting technical report and review-specificity coach.
   solves: Targets mechanical, arithmetic, and reporting omissions that time-pressed human referees miss while nudging vague two-line reviews toward concrete critique.
-  breaks_when: 'Reviewers rubber-stamp the AI report, LLMs invent plausible flaw lists on strong papers, or unlogged desk tools penalize non-Anglophone manuscripts without human override tracking. AI scores also move with the model version and with wording: on the same 183 ICLR 2027 submissions a newer Claude Opus version rated 10% on the accept side of the review form against 62% for an older one (Guo 2026 preprint), and across 504 papers six LLM reviewers more often scored a confident rewrite above its hedged rewrite than the reverse (Vasu et al. 2026 preprint).'
-  fault_lines: [F2, F4]
+  breaks_when: 'Reviewers rubber-stamp the AI report, LLMs invent plausible flaw lists on strong papers, or unlogged desk tools penalize non-Anglophone manuscripts
+    without human override tracking. AI scores also move with the model version and with wording: on the same 183 ICLR 2027 submissions a newer Claude Opus version
+    rated 10% on the accept side of the review form against 62% for an older one (Guo 2026 preprint), and across 504 papers six LLM reviewers more often scored a
+    confident rewrite above its hedged rewrite than the reverse (Vasu et al. 2026 preprint). Multiple models are less independent than multiple human reviewers: in
+    a 2026 preprint, the scoring errors of eight models from eight families were two to four times more correlated than human errors, so together they scored papers
+    only as well as 2.4 to 3.0 human reviewers. In one UK funding call, human review of all proposals recommended ten projects that AI triage had rejected.'
+  fault_lines:
+  - F2
+  - F4
 
 - id: M2
   name: Forensic Integrity Hubs & Adversarial Sanitization
@@ -24,16 +37,25 @@
   stage: submission_triage
   maturity: deployed_commercial_and_academic
   examples:
-    - STM Integrity Hub & publisher paper-mill / review-mill screening pipelines
-    - Screening for hidden white-font or micro-font PDF text aimed at LLM reviewers (recommended; a flagging tool for CHI 2027 is described secondhand)
-    - OCR conversion of submitted PDFs, which removed the effect of hidden-text instructions on AI review scores in one test (Jarrett et al., JAMA Network Open 2026)
-    - Automated reference-existence cross-checks against bibliographic databases (~$0.04/paper API cost in one venue-scale scan, before human adjudication)
-    - Proposed due-process safeguards for misconduct screening, with human verification and author reply (Hosseini & Resnik 2024/2025)
-    - 'Detector screening of all submissions to the NeurIPS 2026 position paper track (Pangram): 178 desk rejections announced, and the authors of 123 further submissions asked for a version history'
-  mechanism: "Treats manuscript ingestion like cybersecurity with due process: flags invisible PDF prompt layers, cross-checks cited DOIs and titles against bibliographic registries, screens figures for duplication or generative artifacts, and routes candidate flags to human editors before any adverse decision."
+  - STM Integrity Hub & publisher paper-mill / review-mill screening pipelines
+  - Screening for hidden white-font or micro-font PDF text aimed at LLM reviewers (recommended; a flagging tool for CHI 2027 is described secondhand)
+  - OCR conversion of submitted PDFs, which removed the effect of hidden-text instructions on AI review scores in one test (Jarrett et al., JAMA Network Open 2026)
+  - Automated reference-existence cross-checks against bibliographic databases (~$0.04/paper API cost in one venue-scale scan, before human adjudication)
+  - Proposed due-process safeguards for misconduct screening, with human verification and author reply (Hosseini & Resnik 2024/2025)
+  - 'Detector screening of all submissions to the NeurIPS 2026 position paper track (Pangram): by the chairs'' December report, 177 desk rejections and 119 submissions
+    asked for evidence of human authorship, of which 60 responded and 18 had the rejection overturned'
+  - 'Marker instructions embedded in every NeurIPS 2026 submission PDF, to catch reviewers who give a paper to a language model: 197 reviewers and 35 area chairs
+    found in violation after manual verification'
+  mechanism: 'Treats manuscript ingestion like cybersecurity with due process: flags invisible PDF prompt layers, cross-checks cited DOIs and titles against bibliographic
+    registries, screens figures for duplication or generative artifacts, and routes candidate flags to human editors before any adverse decision.'
   solves: Flags candidate phantom citations and crude prompt injections before volunteer referee hours are spent.
-  breaks_when: Selected AI-manipulated Western blots and xenograft figures fool PhD readers near chance (50.5%), semantic rewrites evade surface filters, and unverified desk flags risk false accusations without transparent author appeal routes.
-  fault_lines: [F2, F4, F6]
+  breaks_when: Selected AI-manipulated Western blots and xenograft figures fool PhD readers near chance (50.5%), semantic rewrites evade surface filters, and unverified
+    desk flags risk false accusations without transparent author appeal routes. In 2026 a hidden prompt added at revision stayed in a published paper until a sleuth
+    found it and the publisher retracted the paper.
+  fault_lines:
+  - F2
+  - F4
+  - F6
 
 - id: M3
   name: Costly-Signal & Scarcity Restoration
@@ -41,16 +63,26 @@
   stage: submission_triage
   maturity: proposed_and_selectively_piloted
   examples:
-    - American Journal of Political Science (AJPS) rolling 12-month cap of 3 submissions per author or co-author, with one annual waiver request (enacted 4 Nov 2026)
-    - arXiv limit of 2 submissions per calendar month per submitter from October 2026 (up to 3 active submissions, a limit in place since 2024)
-    - Individual proposal ahead of ICML 2027 for a human-reviewed conference track with a hard per-author cap beside an uncapped AI-reviewed track (Yona 2026)
-    - 'ICLR 2027: at most 20 submissions per author, and at most one submission per author on which no author is a qualified reciprocal reviewer (program chairs'' post, 2 September 2026)'
-    - 'ACL Rolling Review from October 2026: one qualified reviewer or chair per submission or a lottery for spare capacity; 20 submissions per author per cycle, 5 as first author'
-    - 'ESAIM: Probability and Statistics pause on new submissions, 19 October to 8 November 2026'
-  mechanism: "Because polished prose no longer signals scarce human labor, venues shift screening to resources that models cannot mint infinitely: rolling per-author submission budgets and capped human-reviewed tracks."
-  solves: Aims to cap zero-marginal-cost submission surges directly (effectiveness untested; arXiv calls its limit a stopgap) without relying on brittle AI-text classifiers or token watermarks.
-  breaks_when: Flat co-author caps squeeze large interdisciplinary labs and early-career collaborators. ICLR's chairs say the reviewer-linked limit creates an incentive for gift authorship, and ACL's committee says its policy may exclude new researchers who cannot supply a reviewer.
-  fault_lines: [F3, F4, F7]
+  - American Journal of Political Science (AJPS) rolling 12-month cap of 3 submissions per author or co-author, with one annual waiver request (enacted 4 Nov 2026)
+  - arXiv limit of 2 submissions per calendar month per submitter from October 2026 (up to 3 active submissions, a limit in place since 2024)
+  - Individual proposal ahead of ICML 2027 for a human-reviewed conference track with a hard per-author cap beside an uncapped AI-reviewed track (Yona 2026)
+  - 'ICLR 2027: at most 20 submissions per author, and at most one submission per author on which no author is a qualified reciprocal reviewer (program chairs'' post,
+    2 September 2026)'
+  - 'ACL Rolling Review from October 2026: one qualified reviewer or chair per submission or a lottery for spare capacity; 20 submissions per author per cycle, 5
+    as first author'
+  - 'ESAIM: Probability and Statistics pause on new submissions, 19 October to 8 November 2026'
+  - 'ICML 2027: at most 20 submissions per author, and rejection of clear cases by area chairs before reviewers are assigned; the NeurIPS 2026 chairs expect limits
+    per primary author'
+  mechanism: 'Because polished prose no longer signals scarce human labor, venues shift screening to resources that models cannot mint infinitely: rolling per-author
+    submission budgets and capped human-reviewed tracks.'
+  solves: Aims to cap zero-marginal-cost submission surges directly (effectiveness untested; arXiv calls its limit a stopgap) without relying on brittle AI-text classifiers
+    or token watermarks.
+  breaks_when: Flat co-author caps squeeze large interdisciplinary labs and early-career collaborators. ICLR's chairs say the reviewer-linked limit creates an incentive
+    for gift authorship, and ACL's committee says its policy may exclude new researchers who cannot supply a reviewer.
+  fault_lines:
+  - F3
+  - F4
+  - F7
 
 - id: M4
   name: Process Provenance ("Research Flight Recorders")
@@ -58,15 +90,29 @@
   stage: writing
   maturity: early_pilots_and_proposals
   examples:
-    - End-to-end agent log traces, full hypothesis pools, and code-execution audits tested in PNAS (Luo, Kasirzadeh & Shah 2026) and proposed in Cell (Guo et al. 2026)
-    - Funded archives of raw images, instrument outputs, and provenance metadata proposed in Nature (Shi, Nie & Kong 2026)
-    - Proposed four-dimension AI disclosure in Pediatric Research (Coppes et al. 2026) & the proposed Resnik–Hosseini three-tier materiality framework vs. JACC's existing writing-only exemption (Krumholz 2026)
-    - Registered Reports (Stage 1 pre-data acceptance) and Lean formal proof verification in mathematics and theoretical CS
-    - 'NeurIPS 2026 position paper track appeal: a version history showing the text before the AI edits, after them, and as submitted'
-  mechanism: Audits how a study unfolded across hypotheses, raw instrument files, rejected runs, and formal proofs so editors and readers can inspect analytical choices that a polished manuscript PDF conceals.
-  solves: Targets post-hoc selection bias, undocumented data modifications, and low-information AI checkboxes (in one PNAS study of two AI-scientist systems, an LLM auditor's accuracy on a constructed benchmark rose from 53.7% to 81.5% when given logs and code).
-  breaks_when: High tooling friction outside computational fields; exploratory wet-lab science looks messy when surveilled commit-by-commit, and long-term raw-file repositories require sustained funder support. Logs record what ran, not whether the analysis was sound, and in one red-team preprint AI-assisted human auditors with logs, code and reruns (90 minutes each) did not separate deliberately sabotaged experiments from honest ones significantly better than chance (AUROC 0.59). In one preprint, a check that a reported number merely appears somewhere in an agent's output files accepted 87–95% of unsupported claims; a stricter checker that traced each number to its source certified about 23% of claims (78 of 85 confirmed by hand), and an LLM verifier accepted 36% of the unsupported ones (Alfaqeeh et al. 2026).
-  fault_lines: [F1, F3, F7]
+  - End-to-end agent log traces, full hypothesis pools, and code-execution audits tested in PNAS (Luo, Kasirzadeh & Shah 2026) and proposed in Cell (Guo et al. 2026)
+  - Funded archives of raw images, instrument outputs, and provenance metadata proposed in Nature (Shi, Nie & Kong 2026)
+  - Proposed four-dimension AI disclosure in Pediatric Research (Coppes et al. 2026) & the proposed Resnik–Hosseini three-tier materiality framework vs. JACC's existing
+    writing-only exemption (Krumholz 2026)
+  - Registered Reports (Stage 1 pre-data acceptance) and Lean formal proof verification in mathematics and theoretical CS
+  - 'NeurIPS 2026 position paper track appeal: a version history showing the text before the AI edits, after them, and as submitted'
+  - 'A described method in place of a bare declaration: the American Physical Society (June 2026) and the London Mathematical Society (December 2026) require authors
+    to describe substantive AI use, naming the tool and its version'
+  mechanism: Audits how a study unfolded across hypotheses, raw instrument files, rejected runs, and formal proofs so editors and readers can inspect analytical choices
+    that a polished manuscript PDF conceals.
+  solves: Targets post-hoc selection bias, undocumented data modifications, and low-information AI checkboxes (in one PNAS study of two AI-scientist systems, an LLM
+    auditor's accuracy on a constructed benchmark rose from 53.7% to 81.5% when given logs and code).
+  breaks_when: High tooling friction outside computational fields; exploratory wet-lab science looks messy when surveilled commit-by-commit, and long-term raw-file
+    repositories require sustained funder support. Logs record what ran, not whether the analysis was sound, and in one red-team preprint AI-assisted human auditors
+    with logs, code and reruns (90 minutes each) did not separate deliberately sabotaged experiments from honest ones significantly better than chance (AUROC 0.59).
+    In one preprint, a check that a reported number merely appears somewhere in an agent's output files accepted 87–95% of unsupported claims; a stricter checker
+    that traced each number to its source certified about 23% of claims (78 of 85 confirmed by hand), and an LLM verifier accepted 36% of the unsupported ones (Alfaqeeh
+    et al. 2026). A 2026 rapid review of 70 publications on reporting AI use found 46 that discussed documentation or metadata beyond the declaration, in almost all
+    cases as records kept by the authors themselves; one captured provenance automatically during the work.
+  fault_lines:
+  - F1
+  - F3
+  - F7
 
 - id: M5
   name: Executable & Modular Research Packages
@@ -88,14 +134,23 @@
   stage: post_pub_audit
   maturity: live_ecosystem
   examples:
-    - eLife PRC model, Review Commons, PCI (Peer Community In), and Genomics x AI rapid community blog
-    - QED Science scoring a year's worth of life-science preprints (57,455), by the developer's account (2026)
-    - Specialized replication, formula, and reference screeners (Astra code-package auditor, GPT-6.1 Sol arXiv math scans, Problematic Paper Screener)
-    - 'LLM-agent reanalysis of 180 published social-science studies (Holtdirk et al. 2026 preprint): in the 169 it completed, the effect size fell within ±0.05 (Cohen''s d) of the original in 24%, and in 80% the agent itself labelled its result the same conclusion as the original'
-  mechanism: Separates rapid open preprint dissemination from binary accept/reject gates; specialized screeners inspect code, proofs, reference tables, and citations while human editors verify flags and curate conceptual significance.
+  - eLife PRC model, Review Commons, PCI (Peer Community In), and Genomics x AI rapid community blog
+  - QED Science scoring a year's worth of life-science preprints (57,455), by the developer's account (2026)
+  - Specialized replication, formula, and reference screeners (Astra code-package auditor, GPT-6.1 Sol arXiv math scans, Problematic Paper Screener)
+  - 'LLM-agent reanalysis of 180 published social-science studies (Holtdirk et al. 2026 preprint): in the 169 it completed, the effect size fell within ±0.05 (Cohen''s
+    d) of the original in 24%, and in 80% the agent itself labeled its result the same conclusion as the original'
+  - Public random-number screens of published papers' data (Blacklight; Metascience Observatory, December 2026), listing hundreds of papers; the Observatory posts
+    findings that pass an AI screen and marks them unreviewed until a person checks them
+  mechanism: Separates rapid open preprint dissemination from binary accept/reject gates; specialized screeners inspect code, proofs, reference tables, and citations
+    while human editors verify flags and curate conceptual significance.
   solves: Aims to reduce multi-journal rejection cascades where one flawed or synthetic manuscript burns several closed referee pools in sequence.
-  breaks_when: University hiring and grant panels still weight legacy journal mastheads, and broadcasting unverified bot flags risks reputational harm when models misread domain notation (F6).
-  fault_lines: [F2, F6, F7]
+  breaks_when: University hiring and grant panels still weight legacy journal mastheads, and broadcasting unverified bot flags risks reputational harm when models
+    misread domain notation (F6). In December 2026 one public dashboard posted 364 AI-screened findings on published papers before any human review, marking them
+    as unreviewed.
+  fault_lines:
+  - F2
+  - F6
+  - F7
 
 - id: M7
   name: Dedicated Agent-Native Venues & Sandboxes
@@ -103,13 +158,22 @@
   stage: publishing_model
   maturity: live_experiment_2025_2026
   examples:
-    - Stanford Agents4Science 2025 (>300 submissions, 48 accepted papers with AI first authors and AI reviewers on OpenReview)
-    - Journal of AI Generated Papers (JAIGP, jaigp.org, launched by César A. Hidalgo in Feb 2026)
-    - Sakana AI Scientist (Yamada et al. 2025; Lu et al. Nature 2026 — same human-filtered, protocol-withdrawn ICLR workshop test) & The Agentic Scientist (an Error Diffusion paper produced by human researchers using a development version, reported accepted at ALIFE 2026)
-  mechanism: Establishes dedicated conferences and journals explicitly labeled for AI-authored or AI-reviewed work so autonomous pipelines can be audited openly outside covert human-only queues.
-  solves: Provides a transparent sandbox for benchmarking agentic workflows, claim-level novelty filters (ClaimNov), and methodological failure modes without covert rule-breaking.
-  breaks_when: 'Critics warn dedicated AI venues normalize synthetic volume ("slop") or obscure heavy human steering behind nominal AI-authorship branding. AI reviewers can also pass invented work: a panel of three LLM reviewers gave agent-written papers with fabricated results an accept-level score in 32.0–67.0% of cases across five fabrication strategies (threshold matched to ICLR 2025''s acceptance rate; Jiang et al., ACL 2026).'
-  fault_lines: [F1, F2, F7]
+  - Stanford Agents4Science 2025 (>300 submissions, 48 accepted papers with AI first authors and AI reviewers on OpenReview)
+  - Journal of AI Generated Papers (JAIGP, jaigp.org, launched by César A. Hidalgo in Feb 2026)
+  - Sakana AI Scientist (Yamada et al. 2025; Lu et al. Nature 2026 — same human-filtered, protocol-withdrawn ICLR workshop test) & The Agentic Scientist (an Error
+    Diffusion paper produced by human researchers using a development version, reported accepted at ALIFE 2026)
+  - 'CNSM 2026 ''Agentic AI Researcher'' track: 21 agent-produced papers, each reviewed by three language models, with accepted papers hosted outside the proceedings'
+  mechanism: Establishes dedicated conferences and journals explicitly labeled for AI-authored or AI-reviewed work so autonomous pipelines can be audited openly outside
+    covert human-only queues.
+  solves: Provides a transparent sandbox for benchmarking agentic workflows, claim-level novelty filters (ClaimNov), and methodological failure modes without covert
+    rule-breaking.
+  breaks_when: 'Critics warn dedicated AI venues normalize synthetic volume ("slop") or obscure heavy human steering behind nominal AI-authorship branding. AI reviewers
+    can also pass invented work: a panel of three LLM reviewers gave agent-written papers with fabricated results an accept-level score in 32.0–67.0% of cases across
+    five fabrication strategies (threshold matched to ICLR 2025''s acceptance rate; Jiang et al., ACL 2026).'
+  fault_lines:
+  - F1
+  - F2
+  - F7
 
 - id: M8
   name: Institutional Journal Exit

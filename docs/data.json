@@ -1,16 +1,16 @@
 {
   "title": "Publishing Under AI (2025–2026)",
-  "version": "1.3",
+  "version": "1.4",
   "position_scale": "-2 argues for pole_a (the more cautious side: keep or tighten human control); +2 argues for pole_b (lets AI in or opens up the system); ±1 leans that way or mainly supplies evidence for it; 0 addresses the question without taking a side.",
-  "generated_at": "2026-12-02T20:04:25Z",
+  "generated_at": "2026-12-17T10:41:36Z",
   "counts": {
-    "sources": 194,
-    "empirical_and_preprints": 77,
-    "editorials_and_comments": 47,
-    "blogs_sleuths_experiments": 45,
+    "sources": 230,
+    "empirical_and_preprints": 92,
+    "editorials_and_comments": 51,
+    "blogs_sleuths_experiments": 62,
     "social_posts": 25,
-    "sources_2025_2026": 190,
-    "with_verbatim_excerpt": 194,
+    "sources_2025_2026": 226,
+    "with_verbatim_excerpt": 230,
     "fault_lines": 7,
     "models": 8
   },
@@ -64,10 +64,12 @@
       "stage": "writing",
       "signal_type": "Corpus-scale adoption",
       "headline": "Distinct estimators put AI-assisted writing at ≥13.5% of 2024 PubMed abstracts and 89% of December 2025 PMC full texts",
-      "detail": "Excess-vocabulary tracking across 15M+ PubMed abstracts placed 2024 LLM-assisted prevalence at ≥13.5%, while a newer estimator applied to structured English-language PubMed Central full texts estimates 89% in December 2025 (and 68% in Discussion versus 32% in Methods on random 255-word crops). Because the corpora, text units, and statistical estimators differ, the two figures measure distinct slices of biomedical writing.",
+      "detail": "Excess-vocabulary tracking across 15M+ PubMed abstracts placed 2024 LLM-assisted prevalence at ≥13.5%, while a newer estimator applied to structured English-language PubMed Central full texts estimates 89% in December 2025 (and 68% in Discussion versus 32% in Methods on random 255-word crops). Because the corpora, text units, and statistical estimators differ, the two figures measure distinct slices of biomedical writing. Two field-level preprints add detail. In a sample of 3,150 abstracts from 15 rheumatology journals, a commercial detector flagged none of 600 from 2021–2022 and 39.5% of those from 2026. A statistical model of marker words in 207,111 astrophysics preprints estimates that 54% of 2025 papers carry a language-model trace, and at least 36% under every variant the authors tested.",
       "evidence_ids": [
         "kobak-2025-excess-vocab",
-        "holzwarth-2026-biomed-fulltext-llm"
+        "holzwarth-2026-biomed-fulltext-llm",
+        "madrid-garcia-2026-ai-text-rheumatology-abstracts",
+        "saad-ting-2026-astronomy-papers-language-model-assistance"
       ]
     },
     {
@@ -91,7 +93,7 @@
       "stage": "citations",
       "signal_type": "Bibliographic contamination",
       "headline": "Papers with at least one possibly fabricated reference climb from 6.3 to 23.0 per 10,000 (2023–Q1 2026)",
-      "detail": "Screening 500,000 peer-reviewed papers in chemistry, physics, materials science, engineering and computer science found papers with at least one possibly fabricated reference rising from 6.3 per 10,000 in 2023 to 23.0 per 10,000 in the first quarter of 2026 (85.8% precision on masked checks; ‘fabricated’ means the reference could not be verified). The same team's audit of 2.5 million biomedical papers in PubMed Central found 4,046 fabricated references in 2,810 papers, at a rate that rose more than twelvefold to about 57 per 10,000 papers by early 2026, and an audit of 111 million references across arXiv, bioRxiv, SSRN and PubMed Central conservatively estimates 146,932 hallucinated citations in 2025 alone. At NeurIPS and USENIX Security 2025, about 1 in 20 accepted papers carried at least two suspect references before human checking, and most flags checked by hand proved recoverable or false. At NAACL, ACL and EMNLP (main, Findings and workshop papers), papers with at least one reference that the authors, checking by hand, could not find, or that differed from every reliable source in at least two of title, authors, venue and pages, rose from 0.28% in 2024 to 2.65% in 2025; 301 of the 2,950 automatically flagged papers were confirmed, and AI use was not measured. A Nature correspondence argues that confirmed hallucinated citations should count as misconduct. Real references can fail as well. A meta-analysis of studies of medical publications from 1984 to 2022 estimated that about 8% of quotations (in the 36 studies reporting it) were not supported at all and about 17% had some error, with no trend since the 1980s.",
+      "detail": "Screening 500,000 peer-reviewed papers in chemistry, physics, materials science, engineering and computer science found papers with at least one possibly fabricated reference rising from 6.3 per 10,000 in 2023 to 23.0 per 10,000 in the first quarter of 2026 (85.8% precision on masked checks; ‘fabricated’ means the reference could not be verified). The same team's audit of 2.5 million biomedical papers in PubMed Central found 4,046 fabricated references in 2,810 papers, at a rate that rose more than twelvefold to about 57 per 10,000 papers by early 2026, and an audit of 111 million references across arXiv, bioRxiv, SSRN and PubMed Central conservatively estimates 146,932 hallucinated citations in 2025 alone. At NeurIPS and USENIX Security 2025, about 1 in 20 accepted papers carried at least two suspect references before human checking, and most flags checked by hand proved recoverable or false. At NAACL, ACL and EMNLP (main, Findings and workshop papers), papers with at least one reference that the authors, checking by hand, could not find, or that differed from every reliable source in at least two of title, authors, venue and pages, rose from 0.28% in 2024 to 2.65% in 2025; 301 of the 2,950 automatically flagged papers were confirmed, and AI use was not measured. A Nature correspondence argues that confirmed hallucinated citations should count as misconduct. Real references can fail as well. A meta-analysis of studies of medical publications from 1984 to 2022 estimated that about 8% of quotations (in the 36 studies reporting it) were not supported at all and about 17% had some error, with no trend since the 1980s. A failed identifier is not always an invented work. A preregistered preprint on 10.3 million DOIs cited in social-science journals found that DOIs resolving at no registry rose from 3.56 to 9.04 per 1,000 references between submissions before ChatGPT and those of May to November 2025; in its hand check, works that do not exist made up about 5% of the failing DOIs in 2025 submissions. At NeurIPS 2026, papers with two or more hallucinated citations were rejected: 89 in the position paper track, 56 of which area chairs had already recommended for rejection, and in the main track about 25 of 463 appeals were granted.",
       "evidence_ids": [
         "topaz-2026-fabricated-references-500k",
         "russinovich-2026-phantom-references",
@@ -99,7 +101,10 @@
         "topaz-2026-lancet-fabricated-citations-biomed",
         "zhao-2026-hallucinated-citations-wild",
         "baethge-jergas-2025-quotation-inaccuracy-medicine",
-        "sakai-2026-hallucitation-acl-conferences"
+        "sakai-2026-hallucitation-acl-conferences",
+        "stefkovics-2026-hallucinated-references-social-science",
+        "neurips-2026-position-track-reflections",
+        "neurips-2026-main-track-review-reflections"
       ]
     },
     {
@@ -107,7 +112,7 @@
       "stage": "submission_triage",
       "signal_type": "Policy-practice gap & submission caps",
       "headline": "Public AI disclosures appeared in ~0.1% of papers sampled from 2023 to early 2025 and private ones in 3–6% of medical-journal submissions, while arXiv and AJPS cap submissions",
-      "detail": "Across 5,114 journals and 5.2 million papers, He and Bu found that about 70% of sampled Q1 journals had AI policies by January 2025, yet public writing-assistance statements appeared in only 76 of 75,172 sampled full texts published since 2023 (about 0.1% overall, rising from 0.01% in early 2023 to 0.43% in the first quarter of 2025); a PNAS exchange debated how far private submission declarations change that picture. Private declarations at two medical publishers tell a similar story: 5.7% of 25,114 research manuscripts submitted to BMJ Group journals in 2024 and 3.3% of 105,538 manuscripts submitted to 13 JAMA Network journals (rising to about 6% by October 2025) disclosed AI use, far below the 28–76% of researchers who report using it in surveys. In medical education journals, 51 of 2,046 empirical articles from the first half of 2025 (2.5%) carried an AI-use statement, at least four of them saying no AI was used. Two newer studies of other corpora report higher rates. Among sampled medical articles with openly available full text, a language-model classifier found statements that AI was used in 1.0% of 2023 articles, 3.0% of 2025 articles and 7.3% of those from January–April 2026. In a single-author preprint's sample of full texts from engineering journals, a search for three forms of statement found AI writing help declared in 3.7% of 2025 articles, four in five of them at one publisher. In autumn 2026, JACC reaffirmed its exemption for writing-only help, arXiv capped submitters at two papers per calendar month (a year after its computer-science section began requiring peer review for review and position papers), AJPS limited authors to three submissions in any rolling 12 months, and bioRxiv and medRxiv reserved the right to rate-limit authors.",
+      "detail": "Across 5,114 journals and 5.2 million papers, He and Bu found that about 70% of sampled Q1 journals had AI policies by January 2025, yet public writing-assistance statements appeared in only 76 of 75,172 sampled full texts published since 2023 (about 0.1% overall, rising from 0.01% in early 2023 to 0.43% in the first quarter of 2025); a PNAS exchange debated how far private submission declarations change that picture. Private declarations at two medical publishers tell a similar story: 5.7% of 25,114 research manuscripts submitted to BMJ Group journals in 2024 and 3.3% of 105,538 manuscripts submitted to 13 JAMA Network journals (rising to about 6% by October 2025) disclosed AI use, far below the 28–76% of researchers who report using it in surveys. In medical education journals, 51 of 2,046 empirical articles from the first half of 2025 (2.5%) carried an AI-use statement, at least four of them saying no AI was used. Two newer studies of other corpora report higher rates. Among sampled medical articles with openly available full text, a language-model classifier found statements that AI was used in 1.0% of 2023 articles, 3.0% of 2025 articles and 7.3% of those from January–April 2026. In a single-author preprint's sample of full texts from engineering journals, a search for three forms of statement found AI writing help declared in 3.7% of 2025 articles, four in five of them at one publisher. In autumn 2026, JACC reaffirmed its exemption for writing-only help, arXiv capped submitters at two papers per calendar month (a year after its computer-science section began requiring peer review for review and position papers), AJPS limited authors to three submissions in any rolling 12 months, and bioRxiv and medRxiv reserved the right to rate-limit authors. Declared use rises where every article must answer: in a single-author preprint sampling Frontiers articles, declared AI use rose from 7.4% in the third quarter of 2025 to 31.9% in the fourth quarter of 2026 (to 14 December). In astrophysics preprints, 0.81% of 2025 papers declare language-model use, against an estimated 54% that carry a trace. An Oxford University Press survey (2,606 usable responses) calculated that 46% of recent journal authors had used AI in a manuscript without fully disclosing it. That group includes authors never asked to state their use: 42% of all recent journal authors said a journal had asked them to. Rules moved apart during 2026. PLOS Medicine requires disclosure of all AI use, language editing included. The American Physical Society and the London Mathematical Society ask authors to describe substantive use and exempt light editing. ICML 2027 requires an AI disclosure statement in every paper and limits each author to 20 submissions. Version 5 of the COPE, DOAJ, OASPA and WAME principles requires journals to state their AI policy for authors and reviewers. Outside computer science, a single-author preprint estimates that arXiv submissions have run 17.1% above their earlier trend since December 2025.",
       "evidence_ids": [
         "he-bu-2026-journal-ai-policies-fail",
         "wang-2026-policy-snapshots-critique",
@@ -121,7 +126,16 @@
         "openrxiv-approach-to-ai-2026",
         "ans-2026-ai-disclosure-statements-meded",
         "jarrett-2026-ai-transparency-statements-medical",
-        "cokyasar-2026-engineering-writing-after-chat-assistants"
+        "cokyasar-2026-engineering-writing-after-chat-assistants",
+        "han-2026-declining-ai-nonuse-declarations",
+        "saad-ting-2026-astronomy-papers-language-model-assistance",
+        "oup-2026-disclosing-ai-use-academic-research",
+        "routledge-2026-plos-medicine-ai-policies",
+        "aps-2026-updated-ai-policy-journals",
+        "lms-2026-artificial-intelligence-policy",
+        "icml-2026-peer-review-policies-icml-2027",
+        "cope-doaj-oaspa-wame-2026-principles-transparency-v5",
+        "contaldi-2026-arxiv-preprint-growth-break"
       ]
     },
     {
@@ -129,14 +143,15 @@
       "stage": "submission_triage",
       "signal_type": "Industrialized fraud & synthetic figures",
       "headline": "Detected paper-mill output grows rapidly while PhD-level readers reach 50.5% accuracy telling authentic from selected AI-manipulated figures",
-      "detail": "Forensic network analysis finds suspected paper-mill output growing far faster than publications overall, and a classifier trained on retracted mill papers flags 9.87% of 2.6 million cancer-research papers as similar to mill output, a share that rose from about 1% of annual output in the early 2000s to more than 15% by the early 2020s, including in the top 10% of journals. Commentators warn that agentic AI now mines open cohorts such as NHANES and UK Biobank at speed. A scientometric study counts 23,005 articles in 2025 on nine large health datasets that broke from their earlier trend (of 31 modelled), three times the 2022 count, without reviewing papers individually or measuring AI use. A case study of 713 Global Burden of Disease papers in Frontiers journals found analysis code shared for one and AI use declared in 21, and its authors read the surge as at least partly driven by independent authors. In a controlled study, 24 PhD-level biomedical readers judging authentic and selected AI-manipulated Western blot and tumour images were right 50.5% of the time on average.",
+      "detail": "Forensic network analysis finds suspected paper-mill output growing far faster than publications overall, and a classifier trained on retracted mill papers flags 9.87% of 2.6 million cancer-research papers as similar to mill output, a share that rose from about 1% of annual output in the early 2000s to more than 15% by the early 2020s, including in the top 10% of journals. Commentators warn that agentic AI now mines open cohorts such as NHANES and UK Biobank at speed. A scientometric study counts 23,005 articles in 2025 on nine large health datasets that broke from their earlier trend (of 31 modelled), three times the 2022 count, without reviewing papers individually or measuring AI use. A case study of 713 Global Burden of Disease papers in Frontiers journals found analysis code shared for one and AI use declared in 21, and its authors read the surge as at least partly driven by independent authors. In a controlled study, 24 PhD-level biomedical readers judging authentic and selected AI-manipulated Western blot and tumor images were right 50.5% of the time on average. A BMC Medicine study identified 411 redundant papers on the US NHANES survey, each testing an exposure against an outcome that another paper had tested in the same population: 12 appeared in 2022 and 198 in 2024, while NHANES papers overall roughly doubled. AI use in these papers was not measured.",
       "evidence_ids": [
         "richardson-2025-entities-scientific-fraud",
         "luo-2026-generative-ai-biomed-images",
         "barnett-spick-lse-agentic-ai-slop-2026",
         "scancar-2026-paper-mill-screening-cancer",
         "spick-2026-open-datasets-rapidly-scaled-publications",
-        "degen-2026-paper-mill-or-paper-mine-gbd"
+        "degen-2026-paper-mill-or-paper-mine-gbd",
+        "maupin-2025-redundant-publications-generative-ai-era"
       ]
     },
     {
@@ -144,7 +159,7 @@
       "stage": "peer_review",
       "signal_type": "Shadow AI reviewing & detector limits",
       "headline": "Classifiers flag 12–21% of reviews as AI-written, and ICML catches 1% of reviews breaking a no-LLM pledge",
-      "detail": "One preprint classifier flags about 20% of sampled ICLR 2025 reviews and 12% of sampled 2025 Nature Communications reviews as AI-generated, and a detector vendor reports 21% of ICLR 2026 reviews as fully AI-generated. At ICML 2026, hidden watermark phrases caught 795 reviews (about 1%) by reviewers who had agreed not to use LLMs, and in an anonymous survey 22.5% of reviewers under the no-LLM policy said they had used one anyway. An editorial sets a Frontiers survey, in which 53% of reviewers reported using AI, beside an informal count at one journal where more than 95% declared non-use. Controlled experiments show AI reviews agreeing excessively with one another and AI scores rising after an LLM rewrites a paper, and detectors misfire: Pangram and GPTZero label 3.1% and 3.4% of human-written, AI-polished reviews as fully AI-generated. Flag rates also depend on the detector: in one preprint, MELD flagged 62.7% of ICLR 2027 reviews as LLM-generated or LLM-edited and GigaCheck flagged 16.8%, and MELD flagged 39.5% of human reviews that an LLM had polished. Detectors can also fail abruptly at a new model generation: in a preprint, classifiers trained on a vendor's earlier models caught over 85% of rewrites for 18 of 20 later versions but 26.6% for GPT-5 and 3.8% for Meta's Muse-Glimmer, which Pangram labelled fully human-written 79.8% of the time.",
+      "detail": "One preprint classifier flags about 20% of sampled ICLR 2025 reviews and 12% of sampled 2025 Nature Communications reviews as AI-generated, and a detector vendor reports 21% of ICLR 2026 reviews as fully AI-generated. At ICML 2026, hidden watermark phrases caught 795 reviews (about 1%) by reviewers who had agreed not to use LLMs, and in an anonymous survey 22.5% of reviewers under the no-LLM policy said they had used one anyway. An editorial sets a Frontiers survey, in which 53% of reviewers reported using AI, beside an informal count at one journal where more than 95% declared non-use. Controlled experiments show AI reviews agreeing excessively with one another and AI scores rising after an LLM rewrites a paper, and detectors misfire: Pangram and GPTZero label 3.1% and 3.4% of human-written, AI-polished reviews as fully AI-generated. Flag rates also depend on the detector: in one preprint, MELD flagged 62.7% of ICLR 2027 reviews as LLM-generated or LLM-edited and GigaCheck flagged 16.8%, and MELD flagged 39.5% of human reviews that an LLM had polished. Detectors can also fail abruptly at a new model generation: in a preprint, classifiers trained on a vendor's earlier models caught over 85% of rewrites for 18 of 20 later versions but 26.6% for GPT-5 and 3.8% for Meta's Muse-Glimmer, which Pangram labeled fully human-written 79.8% of the time. In a preprint on the public peer-review files of 22,123 Nature Communications papers, a word-frequency estimator puts AI-generated or substantially AI-modified prose at 14.24% of reviewer comments in 2025, against 4.61–5.13% in 2017–2022 (which the authors take as the method's baseline). In author responses, the estimate stays below 2%. NeurIPS 2026 embedded marker instructions in every submitted PDF and, after manual verification, found 197 reviewers and 35 area chairs in violation of its rule against language models in reviewing. In its position paper track the same watermark flagged 12 reviewers, while the Pangram detector gave 19.2% of 2,222 reviews a probability of 0.9 or higher of AI writing. ICML chose one permissive reviewer policy for 2027, citing its 2026 experiment.",
       "evidence_ids": [
         "shen-wang-2026-detecting-ai-peer-reviews",
         "emi-pangram-iclr-21-percent-ai-reviews-2025",
@@ -154,7 +169,11 @@
         "icml-2026-violations-llm-review-policies",
         "kim-2026-icml-llm-review-policy-rct",
         "nakajima-mizuno-2026-llm-turnover-screening",
-        "gusev-2026-twice-told-critiques"
+        "gusev-2026-twice-told-critiques",
+        "dong-2026-ai-use-reviewer-author-exchanges",
+        "neurips-2026-main-track-review-reflections",
+        "neurips-2026-position-track-reflections",
+        "icml-2026-peer-review-policies-icml-2027"
       ]
     },
     {
@@ -162,7 +181,7 @@
       "stage": "peer_review",
       "signal_type": "Adversarial fragility vs. bounded technical screening",
       "headline": "AI reviewers catch planted errors and win editors' blinded preference tests, yet a hidden sentence can flip their verdicts",
-      "detail": "In a clinical-trial preprint, 15 LLMs scored 53–96% on detecting major errors planted in three historical trial reports, against a 27% mean among journal peer reviewers in the original study, and 58–99% on recent trials (the top three models on three of 58), scored by LLM judges without new human comparators; models also flagged 14–29% of error categories in unmodified reports. At AAAI-26, all 22,977 papers that reached full review received an AI review, which surveyed authors and committee members preferred on six of nine criteria while finding it more prone to dwell on minor issues. In a social-science working paper, three former editors preferred AI reviews in 26 of 30 blinded judgments without reading the manuscripts. In a preprint, 45 scientists judged AI reviewers' criticisms of 82 Nature-family papers less often correct than the top-rated referee's (82–86% against 92%). AI reviewers are also easy to steer: a hidden nudge flipped the accept-or-reject recommendations of four commercial models on medical manuscripts in 84% of cases, and warning them barely helped. Converting the manuscript to OCR text removed the effect in one test. Verdicts also move without hidden instructions. On the same 183 ICLR 2027 submissions, Claude Opus 5.5 rated 10% on the accept side of the review form and Opus 4.6 rated 62% (single-author preprint). Six LLM reviewers scored a confident rewrite of each of 504 ICLR papers above its hedged rewrite 1.3 to 7.0 times as often as the reverse. A panel of three LLM reviewers gave agent-written papers with invented results an accept-level score in 32.0–67.0% of cases across five fabrication strategies (threshold matched to ICLR 2025's acceptance rate). A randomized ICLR trial tests a narrower role, feedback on human reviews.",
+      "detail": "In a clinical-trial preprint, 15 LLMs scored 53–96% on detecting major errors planted in three historical trial reports, against a 27% mean among journal peer reviewers in the original study, and 58–99% on recent trials (the top three models on three of 58), scored by LLM judges without new human comparators; models also flagged 14–29% of error categories in unmodified reports. At AAAI-26, all 22,977 papers that reached full review received an AI review, which surveyed authors and committee members preferred on six of nine criteria while finding it more prone to dwell on minor issues. In a social-science working paper, three former editors preferred AI reviews in 26 of 30 blinded judgments without reading the manuscripts. In a preprint, 45 scientists judged AI reviewers' criticisms of 82 Nature-family papers less often correct than the top-rated referee's (82–86% against 92%). AI reviewers are also easy to steer: a hidden nudge flipped the accept-or-reject recommendations of four commercial models on medical manuscripts in 84% of cases, and warning them barely helped. Converting the manuscript to OCR text removed the effect in one test. Verdicts also move without hidden instructions. On the same 183 ICLR 2027 submissions, Claude Opus 5.5 rated 10% on the accept side of the review form and Opus 4.6 rated 62% (single-author preprint). Six LLM reviewers scored a confident rewrite of each of 504 ICLR papers above its hedged rewrite 1.3 to 7.0 times as often as the reverse. A panel of three LLM reviewers gave agent-written papers with invented results an accept-level score in 32.0–67.0% of cases across five fabrication strategies (threshold matched to ICLR 2025's acceptance rate). A randomized ICLR trial tests a narrower role, feedback on human reviews. Adding more AI reviewers yields less than adding more humans: in one preprint, eight language models from eight families together scored papers only as well as 2.4 to 3.0 human reviewers because their errors were two to four times more correlated. In another preprint on 2,267 UK grant proposals, the best of six open-weight models reached a mean rank correlation of 0.26 with average reviewer scores and 0.14 with individual panel members, whose scores correlated with one another at 0.38 on average. In one UK funding call, human review of all 179 proposals ended with 15 projects recommended, ten of them from the group that AI triage had rejected. A hidden instruction has also reached the published record: Taylor & Francis retracted a paper after its authors confirmed adding a hidden prompt to the revised manuscript.",
       "evidence_ids": [
         "lin-2026-hidden-prompts-peer-review",
         "brian-rust-2026-llm-clinical-trial-errors",
@@ -174,7 +193,11 @@
         "jarrett-2026-ocr-invisible-text-injection",
         "guo-2026-version-drift-llm-peer-review",
         "vasu-2026-linguistic-bias-llm-peer-review",
-        "jiang-2026-badscientist-llm-reviewers"
+        "jiang-2026-badscientist-llm-reviewers",
+        "wei-2026-second-opinions-or-echoes",
+        "thelwall-2026-scoring-grant-applications-llms",
+        "crane-2026-pilot-projects-call-update",
+        "pathak-retraction-watch-hidden-prompts-published-papers-2026"
       ]
     },
     {
@@ -182,7 +205,7 @@
       "stage": "publishing_model",
       "signal_type": "Autonomous pipelines, workflow blind spots & executable packages",
       "headline": "AI Scientist enters Nature, ALIFE 2026 accepts a co-created paper, and PNAS shows why manuscript-only audits miss flaws",
-      "detail": "Alongside Nature's report on The AI Scientist (covering a human-filtered, protocol-withdrawn workshop run) and the reported acceptance at ALIFE 2026 of an Error Diffusion paper that human researchers produced using a development version of The Agentic Scientist, a 2026 PNAS study showed that giving an LLM-based auditor agent logs and code lifted its accuracy from 53.7% to 81.5% on a constructed flaw benchmark — complementing PaperBench's partial-credit rubric scores (21.0% for Claude 3.5 Sonnet with BasicAgent; 24.4–26.0% for o1 with IterativeAgent; not the share of papers replicated), ClaimNov's controlled novelty benchmark, and Paper2Agent's 74/100 MCP conversions. In a red-team preprint, 25 AI-assisted human auditors, given 90 minutes each with code, logs and the right to rerun experiments, did not separate sabotaged from honest experiments significantly better than chance (AUROC 0.59; one human saboteur). In a benchmark preprint, none of 135 agent-written papers met every condition the scientists had set, and an automated judge, itself the top-scoring agent, failed 114 on integrity. A re-analysis by another group re-graded 30 of the papers with a second automated judge (a different model and setup), which passed 12 on integrity where the official judge passed 6; the disagreements were not adjudicated. In its hand-labelled sample, 47 of 53 unsupported numbers were present in the agent's own files but belonged to a different experiment, metric, run or statistic. Galaxy's developers report that 30 runs of three coding agents planned 18 distinct pipelines for one RNA-seq replication.",
+      "detail": "Alongside Nature's report on The AI Scientist (covering a human-filtered, protocol-withdrawn workshop run) and the reported acceptance at ALIFE 2026 of an Error Diffusion paper that human researchers produced using a development version of The Agentic Scientist, a 2026 PNAS study showed that giving an LLM-based auditor agent logs and code lifted its accuracy from 53.7% to 81.5% on a constructed flaw benchmark — complementing PaperBench's partial-credit rubric scores (21.0% for Claude 3.5 Sonnet with BasicAgent; 24.4–26.0% for o1 with IterativeAgent; not the share of papers replicated), ClaimNov's controlled novelty benchmark, and Paper2Agent's 74/100 MCP conversions. In a red-team preprint, 25 AI-assisted human auditors, given 90 minutes each with code, logs and the right to rerun experiments, did not separate sabotaged from honest experiments significantly better than chance (AUROC 0.59; one human saboteur). In a benchmark preprint, none of 135 agent-written papers met every condition the scientists had set, and an automated judge, itself the top-scoring agent, failed 114 on integrity. A re-analysis by another group re-graded 30 of the papers with a second automated judge (a different model and setup), which passed 12 on integrity where the official judge passed 6; the disagreements were not adjudicated. In its hand-labeled sample, 47 of 53 unsupported numbers were present in the agent's own files but belonged to a different experiment, metric, run or statistic. Galaxy's developers report that 30 runs of three coding agents planned 18 distinct pipelines for one RNA-seq replication. Late in 2026, AI-produced papers reached mathematics, a physics journal set out how it would judge AI-assisted results, and one conference gave AI-produced papers a track of their own. As Retraction Watch reported, OpenAI posted 722 manuscripts by an internal AI model in its own repository and withdrew three the next day. The editors of Physical Review Letters kept their acceptance criteria unchanged, warning that where AI substantially speeds progress, achieving what used to be difficult may no longer meet them. In an organizers' preprint on an AI-only conference track, three language-model reviewers ranked 20 agent-produced papers alike but graded them on different scales, and only one flagged the three papers over the page limit. In November 2026, an Anthropic mathematician released a 17-million-line Lean library, written with Claude, claiming a proof of the Riemann Hypothesis; the Lean FRO and Mathlib Initiative certified the formal code within a day. Their statement mentions no journal or peer review. Mathematicians in IEEE Spectrum disagreed on whether a machine-checked argument that humans do not yet fully understand counts as a proof.",
       "evidence_ids": [
         "lu-2026-nature-end-to-end-ai-scientist",
         "lange-2026-agentic-scientist-v3",
@@ -193,7 +216,25 @@
         "shenoy-2026-auditors-research-sabotage",
         "kim-2026-into-the-unknown-agent-papers",
         "baker-nekrutenko-2026-verifiable-agentic-science-galaxy",
-        "alfaqeeh-2026-misattributed-numbers-agent-papers"
+        "alfaqeeh-2026-misattributed-numbers-agent-papers",
+        "gallegos-retraction-watch-openai-withdraws-math-preprints-2026",
+        "garisto-fernandes-2026-prl-selectivity-generative-ai",
+        "varga-2026-ai-only-conference-track-lessons",
+        "lean-fro-mathlib-2026-verification-riemann-hypothesis"
+      ]
+    },
+    {
+      "id": "SW9",
+      "stage": "post_pub_audit",
+      "signal_type": "Public AI audits of published papers",
+      "headline": "Public scans of millions of papers list hundreds whose reported data match a random-number generator; in one scan, 372 of 419 papers that passed an AI screen had not yet been reviewed by a person",
+      "detail": "In December 2026 two groups published the results of matching numbers in papers' data against the output of common random-number generators. Blacklight scanned more than a million papers and listed 500 in which, it says, such values are plotted or tabulated as data; it makes no claims about intent and gives no false-positive rate. The Metascience Observatory screened about eight million open-access papers; on 17 December 2026 its dashboard showed 419 papers whose matches had passed a screen by Claude models, 40 confirmed by a person and 372 not yet reviewed by one, 364 of them already posted and marked as unreviewed. The two efforts are linked: the author of the Observatory's screen says Blacklight's founder first pointed out the method, the Observatory's home page lists that founder on its board of directors, and the dashboard counted 169 papers on both lists. The Observatory's author also relays Blacklight's founder's 0.45% hit rate for Nature Communications, against the Observatory's 0.073%, noting that Blacklight tests more seeds and generators. By 16 December Blacklight had added five author responses, all confirming that the values were generated. In one case Blacklight withdrew its claim that the values had been plotted, in another it confirmed that particle counts and classification were unaffected, and in a third the authors said the simulated panel was for illustration only and was declared in a code-repository comment (though Blacklight found no mention in the paper). Audits in which a model judges a paper's reasoning also tested how far their own counts held up. In an AI audit of economics papers, 71 of 211 problems that the auditing models graded major still changed a headline result after an independent AI verifier and, for about two in five, a hand check; most of the rest were real but moderate. In an AI audit of astrophysics papers, one Claude Opus session found each of the 872 errors named and a second re-derived it, though the author notes that the second session may agree somewhat too readily. No person checked any of them, and a third session upheld 33 of 40 sampled. A reproduction agent tested on errors that students had found in published economics articles reported 1 to 3 of the 8 errors across four runs.",
+      "evidence_ids": [
+        "blacklight-2026-random-numbers-reported-as-data",
+        "elton-2026-random-number-generator-screen",
+        "handmer-2026-auditing-economics",
+        "handmer-2026-physics-audited-by-machine",
+        "klotz-kranz-2026-reproducing-catching-issues"
       ]
     }
   ],
@@ -331,11 +372,13 @@
         "Nature Biotechnology \"Reviewer 4\" proposal, JAMA Network's stated plan to explore \"driver-assistance\" hybrid strategies, & OpenAI Prism Paper Review workflow (2025–2026)",
         "Clinical-trial methodological error screeners tested on inserted RCT flaws (Brian et al. 2026 preprint)",
         "Springer Nature and Google DeepMind prototype of an AI assistant for peer reviewers, under test (announced 26 October 2026)",
-        "Journal of Korean Medical Science closed, journal-run system that checks references during peer review, in development (Yoo 2026)"
+        "Journal of Korean Medical Science closed, journal-run system that checks references during peer review, in development (Yoo 2026)",
+        "ICML 2027: one rule for all reviewers, allowing privacy-compliant language models for understanding papers and polishing reviews and barring delegated judgment (announced November 2026)",
+        "London Mathematical Society journals (December 2026): reviewers and editors may use AI tools on a manuscript if the tool's terms rule out training on it; AI may not make the overall assessment, and authors who used no AI may choose a fully human review"
       ],
       "mechanism": "Manuscripts stay under human editorial accountability while bounded AI tools run consistency, statistical, and reporting checks — either upstream for authors before submission or alongside human referees as a non-voting technical report and review-specificity coach.",
       "solves": "Targets mechanical, arithmetic, and reporting omissions that time-pressed human referees miss while nudging vague two-line reviews toward concrete critique.",
-      "breaks_when": "Reviewers rubber-stamp the AI report, LLMs invent plausible flaw lists on strong papers, or unlogged desk tools penalize non-Anglophone manuscripts without human override tracking. AI scores also move with the model version and with wording: on the same 183 ICLR 2027 submissions a newer Claude Opus version rated 10% on the accept side of the review form against 62% for an older one (Guo 2026 preprint), and across 504 papers six LLM reviewers more often scored a confident rewrite above its hedged rewrite than the reverse (Vasu et al. 2026 preprint).",
+      "breaks_when": "Reviewers rubber-stamp the AI report, LLMs invent plausible flaw lists on strong papers, or unlogged desk tools penalize non-Anglophone manuscripts without human override tracking. AI scores also move with the model version and with wording: on the same 183 ICLR 2027 submissions a newer Claude Opus version rated 10% on the accept side of the review form against 62% for an older one (Guo 2026 preprint), and across 504 papers six LLM reviewers more often scored a confident rewrite above its hedged rewrite than the reverse (Vasu et al. 2026 preprint). Multiple models are less independent than multiple human reviewers: in a 2026 preprint, the scoring errors of eight models from eight families were two to four times more correlated than human errors, so together they scored papers only as well as 2.4 to 3.0 human reviewers. In one UK funding call, human review of all proposals recommended ten projects that AI triage had rejected.",
       "fault_lines": [
         "F2",
         "F4"
@@ -353,11 +396,12 @@
         "OCR conversion of submitted PDFs, which removed the effect of hidden-text instructions on AI review scores in one test (Jarrett et al., JAMA Network Open 2026)",
         "Automated reference-existence cross-checks against bibliographic databases (~$0.04/paper API cost in one venue-scale scan, before human adjudication)",
         "Proposed due-process safeguards for misconduct screening, with human verification and author reply (Hosseini & Resnik 2024/2025)",
-        "Detector screening of all submissions to the NeurIPS 2026 position paper track (Pangram): 178 desk rejections announced, and the authors of 123 further submissions asked for a version history"
+        "Detector screening of all submissions to the NeurIPS 2026 position paper track (Pangram): by the chairs' December report, 177 desk rejections and 119 submissions asked for evidence of human authorship, of which 60 responded and 18 had the rejection overturned",
+        "Marker instructions embedded in every NeurIPS 2026 submission PDF, to catch reviewers who give a paper to a language model: 197 reviewers and 35 area chairs found in violation after manual verification"
       ],
       "mechanism": "Treats manuscript ingestion like cybersecurity with due process: flags invisible PDF prompt layers, cross-checks cited DOIs and titles against bibliographic registries, screens figures for duplication or generative artifacts, and routes candidate flags to human editors before any adverse decision.",
       "solves": "Flags candidate phantom citations and crude prompt injections before volunteer referee hours are spent.",
-      "breaks_when": "Selected AI-manipulated Western blots and xenograft figures fool PhD readers near chance (50.5%), semantic rewrites evade surface filters, and unverified desk flags risk false accusations without transparent author appeal routes.",
+      "breaks_when": "Selected AI-manipulated Western blots and xenograft figures fool PhD readers near chance (50.5%), semantic rewrites evade surface filters, and unverified desk flags risk false accusations without transparent author appeal routes. In 2026 a hidden prompt added at revision stayed in a published paper until a sleuth found it and the publisher retracted the paper.",
       "fault_lines": [
         "F2",
         "F4",
@@ -376,7 +420,8 @@
         "Individual proposal ahead of ICML 2027 for a human-reviewed conference track with a hard per-author cap beside an uncapped AI-reviewed track (Yona 2026)",
         "ICLR 2027: at most 20 submissions per author, and at most one submission per author on which no author is a qualified reciprocal reviewer (program chairs' post, 2 September 2026)",
         "ACL Rolling Review from October 2026: one qualified reviewer or chair per submission or a lottery for spare capacity; 20 submissions per author per cycle, 5 as first author",
-        "ESAIM: Probability and Statistics pause on new submissions, 19 October to 8 November 2026"
+        "ESAIM: Probability and Statistics pause on new submissions, 19 October to 8 November 2026",
+        "ICML 2027: at most 20 submissions per author, and rejection of clear cases by area chairs before reviewers are assigned; the NeurIPS 2026 chairs expect limits per primary author"
       ],
       "mechanism": "Because polished prose no longer signals scarce human labor, venues shift screening to resources that models cannot mint infinitely: rolling per-author submission budgets and capped human-reviewed tracks.",
       "solves": "Aims to cap zero-marginal-cost submission surges directly (effectiveness untested; arXiv calls its limit a stopgap) without relying on brittle AI-text classifiers or token watermarks.",
@@ -398,11 +443,12 @@
         "Funded archives of raw images, instrument outputs, and provenance metadata proposed in Nature (Shi, Nie & Kong 2026)",
         "Proposed four-dimension AI disclosure in Pediatric Research (Coppes et al. 2026) & the proposed Resnik–Hosseini three-tier materiality framework vs. JACC's existing writing-only exemption (Krumholz 2026)",
         "Registered Reports (Stage 1 pre-data acceptance) and Lean formal proof verification in mathematics and theoretical CS",
-        "NeurIPS 2026 position paper track appeal: a version history showing the text before the AI edits, after them, and as submitted"
+        "NeurIPS 2026 position paper track appeal: a version history showing the text before the AI edits, after them, and as submitted",
+        "A described method in place of a bare declaration: the American Physical Society (June 2026) and the London Mathematical Society (December 2026) require authors to describe substantive AI use, naming the tool and its version"
       ],
       "mechanism": "Audits how a study unfolded across hypotheses, raw instrument files, rejected runs, and formal proofs so editors and readers can inspect analytical choices that a polished manuscript PDF conceals.",
       "solves": "Targets post-hoc selection bias, undocumented data modifications, and low-information AI checkboxes (in one PNAS study of two AI-scientist systems, an LLM auditor's accuracy on a constructed benchmark rose from 53.7% to 81.5% when given logs and code).",
-      "breaks_when": "High tooling friction outside computational fields; exploratory wet-lab science looks messy when surveilled commit-by-commit, and long-term raw-file repositories require sustained funder support. Logs record what ran, not whether the analysis was sound, and in one red-team preprint AI-assisted human auditors with logs, code and reruns (90 minutes each) did not separate deliberately sabotaged experiments from honest ones significantly better than chance (AUROC 0.59). In one preprint, a check that a reported number merely appears somewhere in an agent's output files accepted 87–95% of unsupported claims; a stricter checker that traced each number to its source certified about 23% of claims (78 of 85 confirmed by hand), and an LLM verifier accepted 36% of the unsupported ones (Alfaqeeh et al. 2026).",
+      "breaks_when": "High tooling friction outside computational fields; exploratory wet-lab science looks messy when surveilled commit-by-commit, and long-term raw-file repositories require sustained funder support. Logs record what ran, not whether the analysis was sound, and in one red-team preprint AI-assisted human auditors with logs, code and reruns (90 minutes each) did not separate deliberately sabotaged experiments from honest ones significantly better than chance (AUROC 0.59). In one preprint, a check that a reported number merely appears somewhere in an agent's output files accepted 87–95% of unsupported claims; a stricter checker that traced each number to its source certified about 23% of claims (78 of 85 confirmed by hand), and an LLM verifier accepted 36% of the unsupported ones (Alfaqeeh et al. 2026). A 2026 rapid review of 70 publications on reporting AI use found 46 that discussed documentation or metadata beyond the declaration, in almost all cases as records kept by the authors themselves; one captured provenance automatically during the work.",
       "fault_lines": [
         "F1",
         "F3",
@@ -439,11 +485,12 @@
         "eLife PRC model, Review Commons, PCI (Peer Community In), and Genomics x AI rapid community blog",
         "QED Science scoring a year's worth of life-science preprints (57,455), by the developer's account (2026)",
         "Specialized replication, formula, and reference screeners (Astra code-package auditor, GPT-6.1 Sol arXiv math scans, Problematic Paper Screener)",
-        "LLM-agent reanalysis of 180 published social-science studies (Holtdirk et al. 2026 preprint): in the 169 it completed, the effect size fell within ±0.05 (Cohen's d) of the original in 24%, and in 80% the agent itself labelled its result the same conclusion as the original"
+        "LLM-agent reanalysis of 180 published social-science studies (Holtdirk et al. 2026 preprint): in the 169 it completed, the effect size fell within ±0.05 (Cohen's d) of the original in 24%, and in 80% the agent itself labeled its result the same conclusion as the original",
+        "Public random-number screens of published papers' data (Blacklight; Metascience Observatory, December 2026), listing hundreds of papers; the Observatory posts findings that pass an AI screen and marks them unreviewed until a person checks them"
       ],
       "mechanism": "Separates rapid open preprint dissemination from binary accept/reject gates; specialized screeners inspect code, proofs, reference tables, and citations while human editors verify flags and curate conceptual significance.",
       "solves": "Aims to reduce multi-journal rejection cascades where one flawed or synthetic manuscript burns several closed referee pools in sequence.",
-      "breaks_when": "University hiring and grant panels still weight legacy journal mastheads, and broadcasting unverified bot flags risks reputational harm when models misread domain notation (F6).",
+      "breaks_when": "University hiring and grant panels still weight legacy journal mastheads, and broadcasting unverified bot flags risks reputational harm when models misread domain notation (F6). In December 2026 one public dashboard posted 364 AI-screened findings on published papers before any human review, marking them as unreviewed.",
       "fault_lines": [
         "F2",
         "F6",
@@ -459,7 +506,8 @@
       "examples": [
         "Stanford Agents4Science 2025 (>300 submissions, 48 accepted papers with AI first authors and AI reviewers on OpenReview)",
         "Journal of AI Generated Papers (JAIGP, jaigp.org, launched by César A. Hidalgo in Feb 2026)",
-        "Sakana AI Scientist (Yamada et al. 2025; Lu et al. Nature 2026 — same human-filtered, protocol-withdrawn ICLR workshop test) & The Agentic Scientist (an Error Diffusion paper produced by human researchers using a development version, reported accepted at ALIFE 2026)"
+        "Sakana AI Scientist (Yamada et al. 2025; Lu et al. Nature 2026 — same human-filtered, protocol-withdrawn ICLR workshop test) & The Agentic Scientist (an Error Diffusion paper produced by human researchers using a development version, reported accepted at ALIFE 2026)",
+        "CNSM 2026 'Agentic AI Researcher' track: 21 agent-produced papers, each reviewed by three language models, with accepted papers hosted outside the proceedings"
       ],
       "mechanism": "Establishes dedicated conferences and journals explicitly labeled for AI-authored or AI-reviewed work so autonomous pipelines can be audited openly outside covert human-only queues.",
       "solves": "Provides a transparent sandbox for benchmarking agentic workflows, claim-level novelty filters (ClaimNov), and methodological failure modes without covert rule-breaking.",
@@ -492,6 +540,707 @@
     }
   ],
   "sources": [
+    {
+      "id": "han-2026-declining-ai-nonuse-declarations",
+      "title": "Declining Proportion of Generative AI Nonuse Declarations Under a Mandatory Disclosure Form",
+      "authors": "Haeseong Han",
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "MetaArXiv",
+      "source_type": "preprint",
+      "discipline_scope": "cross_disciplinary",
+      "doi": "10.31222/osf.io/dbxak",
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://doi.org/10.31222/osf.io/dbxak",
+      "open_access": true,
+      "pipeline_stages": [
+        "writing",
+        "post_pub_audit"
+      ],
+      "summary": "Frontiers requires a generative-AI statement in every article. In random samples of about 190 Frontiers articles per quarter (1,152 in all), the share declaring that no generative AI was used fell from 92.6% in the third quarter of 2025 to 68.1% in the fourth quarter of 2026 (to 14 December), and declared use rose from 7.4% to 31.9%. The form and its wording were the same throughout 2026, when most of the fall occurred, so the author concludes that the form alone cannot explain the shift; the data cannot separate more AI use from less reluctance to declare it. Two-thirds still declared nonuse at the end of 2026, which the author finds difficult to reconcile with survey and text-based estimates of AI use and says suggests persisting underreporting, although those studies differ in population and measurement. Two articles declared nonuse while naming an AI tool. The author declares a competing interest: developing a platform for recording AI and author contributions to manuscripts.",
+      "verbatim_excerpt": "Because authors' declarations changed under the same form and wording, the form alone cannot explain this shift. The cause may be increasing AI use or decreasing reluctance to disclose it; these data cannot distinguish the two.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "empirical_signal",
+        "ai-use-disclosure",
+        "statement-content",
+        "publisher-template"
+      ],
+      "positions": {
+        "F3": -1
+      },
+      "related_models": [
+        "M4"
+      ]
+    },
+    {
+      "id": "stefkovics-2026-hallucinated-references-social-science",
+      "title": "Hallucinated references in social science journals: Fabricated works or wrong identifiers? A preregistered study of 10 million DOIs",
+      "authors": "Ádám Stefkovics",
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "SocArXiv",
+      "source_type": "preprint",
+      "discipline_scope": "cross_disciplinary",
+      "doi": "10.31235/osf.io/kqxy8",
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://doi.org/10.31235/osf.io/kqxy8",
+      "open_access": true,
+      "pipeline_stages": [
+        "citations",
+        "post_pub_audit"
+      ],
+      "summary": "In a preregistered study, the author checked 10.3 million DOIs cited by 254,678 articles in 1,495 social-science journals of three publishers. DOIs that resolve at no registry rose from 3.56 per 1,000 checked references in submissions before ChatGPT to 9.04 in submissions from May to November 2025, when about one article in five cited at least one. In an exploratory hand check of 160 failing DOIs, nonexistent works made up about 5% of broken DOIs in 2025 submissions; at Springer, most were copy or deposit errors (58%) or wrong DOIs for real works (31%). Contrary to the main preregistered hypothesis, the rate of broken DOIs relative to estimated LLM use nearly doubled after models with web search became available (ratio 1.92). In 61 of 65 references checked, the failing DOI was already printed in the published article; the author concludes that checking each DOI against the cited title before publication would catch most of these errors. LLM use is estimated from abstract wording, so the study cannot tie errors to tools.",
+      "verbatim_excerpt": "Hand checks show that fabricated works made up about 5% of failing DOIs in 2025; most were copy errors or wrong DOIs for real works.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "empirical_signal",
+        "hallucinated-citations",
+        "citation-integrity",
+        "methodological_critique"
+      ],
+      "positions": {
+        "F6": 1
+      },
+      "related_models": [
+        "M2"
+      ]
+    },
+    {
+      "id": "okada-2026-ai-assisted-evaluation-evaluator-seat",
+      "title": "Researchers judged AI-assisted evaluation more strictly as the evaluator",
+      "authors": "Hiroyuki Okada, Shigeto Seno, Mitsuaki Ono, Ung-il Chung, Naganari Ohkura",
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "bioRxiv",
+      "source_type": "preprint",
+      "discipline_scope": "biomed_lifesci",
+      "doi": "10.64898/2026.12.08.772464",
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://doi.org/10.64898/2026.12.08.772464",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "writing"
+      ],
+      "summary": "A preprint reporting two preregistered randomized vignette experiments with three live life-science audiences in Japan (n = 285). In the first, an evaluator used an AI that neither stores nor trains on inputs to read, summarize or draft comments on a paper, report or proposal. Contrary to the registered prediction, 51.0% (75/147) of respondents placed in the evaluator's seat judged this at least somewhat acceptable, against 73.2% (101/138) placed in the evaluated seat; on swapping seats, 24.2% (69/285) rated it lower as evaluator and 13.7% (39/285) higher. In the second, a flattering AI reply did not raise the share choosing to use up ten irreplaceable biopsies (21.2% of 146, against 27.3% of 139 after a candid reply). At one conference, respondents with publication experience who always disclose AI use rose from 10.3% (6/58) in 2025 to 31.7% (19/60) in 2026. The authors recommend confidential institutional AI tools with task-specific rules, and warn against punitive reliance on AI detectors. They note that the audiences were voluntary and Japanese, the scenarios hypothetical and several analyses exploratory; the preregistration is embargoed until 31 January 2027.",
+      "verbatim_excerpt": "Contrary to our registered prediction, confidentiality-preserving AI in document evaluation was rated less acceptable from the evaluator’s seat than from the evaluated seat (51% versus 73% acceptable), and a within-person seat swap showed the same direction.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "empirical_signal",
+        "randomized-experiment",
+        "ai-peer-review",
+        "confidentiality"
+      ],
+      "positions": {
+        "F2": 1
+      },
+      "related_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "crane-2026-pilot-projects-call-update",
+      "title": "Phase One Pilot Projects Call – Update",
+      "authors": "CRANE",
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "CRANE (crane.ac.uk)",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cs_ml",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://www.crane.ac.uk/crane/news/phase-one-pilot-projects-call-update/",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "submission_triage"
+      ],
+      "summary": "CRANE, supported by the UK's EPSRC, received 179 proposals to a cyber security pilot call asking for about £8 million against a budget of £500,000. According to its October 2026 method report, locally hosted language models ranked them and the top 78 went to human peer review; the update page says 14 projects were originally recommended for funding. This update reports that the proposals rejected at the AI stage were afterwards peer reviewed by humans too, and that final recommendations rest on human review alone. Fifteen projects are now recommended: ten from the group the AI triage had rejected, and five of the original 14. CRANE says that, with many high-quality proposals, different evaluation processes will inevitably pick different small subsets, and it intends to publish a comparison of the AI and human assessments in early 2027. The page says the extra review was agreed with the funder and the CRANE Advisory Board but does not say why it was done or how.",
+      "verbatim_excerpt": "Following the additional human peer reviews, 10 proposals initially rejected through AI triage were recommended for funding.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "grant-funding",
+        "triage-automation",
+        "ai-vs-human-review"
+      ],
+      "positions": {
+        "F2": 0
+      },
+      "related_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "varga-2026-ai-only-conference-track-lessons",
+      "title": "Beyond the AI-Written Paper: Lessons for Responsible Research from an AI-Only Conference Track",
+      "authors": "Pal Varga, David Carrascal, Jaime Galán-Jiménez, Elisa Rojas, Christian Esteve Rothenberg",
+      "year": 2026,
+      "date": "2026-12-12",
+      "venue": "arXiv",
+      "source_type": "preprint",
+      "discipline_scope": "cs_ml",
+      "doi": null,
+      "arxiv_id": "2612.20152",
+      "pmid": null,
+      "url": "https://arxiv.org/abs/2612.20152",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "publishing_model",
+        "writing"
+      ],
+      "summary": "The chairs and keynote speaker of an AI-only track at CNSM 2026, a networking conference, report on it. Human 'research directors' could only prompt; language-model agents produced 21 papers, and ChatGPT, Gemini and Claude each reviewed every paper with the same prompt and rubric. Across 20 papers the three reviewers ranked the papers alike (pairwise correlations of 0.80–0.90) but graded on different scales, with mean scores of 72.1 (ChatGPT), 90.3 (Gemini) and 83.2 (Claude) out of 100. Three papers exceeded the page limit and only ChatGPT flagged it. An archive audit found that one reviewer's file for one submission was a byte-identical copy of its review of another; the authors calculate that the selection was unaffected. They conclude that an ensemble of language-model reviewers can rank papers but should not be trusted to grade them or check compliance, and propose records in which every claim is traceable, with the manuscript as only one view of that record. No paper's claims were independently validated.",
+      "verbatim_excerpt": "Across 21 submissions and 63 reviews, the LLM reviewers agreed on the order but not on the scale, rule violations were caught by one reviewer only, and a silent pipeline error was found by a human audit.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "agent_native_venue",
+        "ai-reviewing-ai",
+        "process-provenance",
+        "autonomous-authorship"
+      ],
+      "positions": {
+        "F1": 2,
+        "F2": 1,
+        "F7": 0
+      },
+      "related_models": [
+        "M1",
+        "M4",
+        "M7"
+      ]
+    },
+    {
+      "id": "elton-2026-random-number-generator-screen",
+      "title": "Detecting unreported random number generator usage in scientific papers and datasets",
+      "authors": "Dan Elton",
+      "year": 2026,
+      "date": "2026-12-10",
+      "venue": "More is Different (Substack)",
+      "source_type": "watchdog_investigation",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "open_access": true,
+      "pipeline_stages": [
+        "post_pub_audit"
+      ],
+      "summary": "Dan Elton describes the Metascience Observatory's screen of about eight million open-access papers in Europe PMC against common random-number generators; it yielded 423 papers in which a Claude model judged that values matching a generator were presented as data without disclosure, about 5 per 100,000. Most findings were posted unreviewed; Elton had checked 34 and judged the screener right in 33. On 17 December 2026 the Observatory's dashboard showed 1,308 papers screened by AI, 419 passed and 40 confirmed by a person. His hit rate for Nature Communications papers is 0.073%, against the 0.45% that Blacklight's founder told him of; Elton notes that Blacklight tests many more seeds and generators. 147 of his first 380 are on Blacklight's list, and the screens share an origin: Elton says he learned the method from Blacklight's founder, whom the Observatory's home page lists on its board. He thinks it plausible that a rise since about 2022 in findings with Python and seed 42 reflects people asking coding agents for synthetic data.",
+      "verbatim_excerpt": "So far I have reviewed 34 of these cases myself. In 33/34 of these cases (97%) Sonnet 5.5 has been correct that there was an issue, although the importance of the findings varies enormously from case to case.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "automated_sleuthing",
+        "fabricated-data-screen",
+        "unreviewed-public-flags"
+      ],
+      "positions": {
+        "F6": 2
+      },
+      "related_models": [
+        "M6"
+      ]
+    },
+    {
+      "id": "dong-2026-ai-use-reviewer-author-exchanges",
+      "title": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
+      "authors": "Ke Dong, Chenghua Jia, Yi Bu, An Zeng, Yanmeng Xing",
+      "year": 2026,
+      "date": "2026-12-10",
+      "venue": "arXiv",
+      "source_type": "preprint",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": "2612.16885",
+      "pmid": null,
+      "url": "https://arxiv.org/abs/2612.16885",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review"
+      ],
+      "summary": "Analysis of 652,900 pairs of reviewer questions and author responses from the public peer-review files of 22,123 Nature Communications papers published from 2017 to 2025, a random sample of the 50,922 with such files. A word-frequency estimator puts the share of AI-generated or substantially AI-modified text in reviewer comments at 14.24% in 2025. For 2017–2022, when language models were not yet widely available, it gives 4.61–5.13%, which the authors take as the method's baseline; in author responses the estimate stays below 2%. Within the same review file, reviewers in the third quartile of estimated AI use raised more first-round questions than those in the first quartile (9.19 against 8.45), and pairs of high-AI reviewers asked questions that overlapped about 4 to 6 percentage points more than pairs of low-AI reviewers. Review files were published only at authors' choice before November 2022, so part of the rise may reflect which papers are included; the estimator cannot separate AI-generated from AI-polished or translated text, and its validation is in progress.",
+      "verbatim_excerpt": "Since large language models became widely available, this fraction in reviewer comments has risen sharply to 14.24% in 2025, yet detectable AI use in author responses has remained below 2%.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "empirical_signal",
+        "homogenization_warning",
+        "reviewer_offloading"
+      ],
+      "positions": {
+        "F2": -1,
+        "F5": -1
+      },
+      "related_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "blacklight-2026-random-numbers-reported-as-data",
+      "title": "Hundreds of papers report randomly generated numbers as data",
+      "authors": "Blacklight (no individual author named)",
+      "year": 2026,
+      "date": "2026-12-10",
+      "venue": "Blacklight",
+      "source_type": "watchdog_investigation",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "open_access": true,
+      "pipeline_stages": [
+        "post_pub_audit"
+      ],
+      "summary": "Blacklight scanned over a million papers' source data for sequences that common random-number generators produce from common seeds. It reports 500 papers in which such values are plotted or tabulated as data with no statement that they were simulated; in one example, MATLAB's default generator reproduces all 78 values in one source-data sheet of a 2021 Nature paper. Blacklight makes no claims about intent, noting that some values may be unreplaced placeholders or undescribed simulations, and gives no false-positive rate. Of five author responses added on 16 December, three acknowledge generated or placeholder values, though for one of these Blacklight concedes the values were not plotted or analyzed, contrary to its first statement; one says a panel was simulated for illustration, and one explains the values as plotting positions. Its estimate that over 1% of empirical papers are affected, and its statement that the share it found doubled in the last year, likely because AI tools make data fabrication easier, come without a published method. Listed papers cluster in journals requiring source data.",
+      "verbatim_excerpt": "We scanned the source data of over a million papers for sequences that common generators produce from common seeds. In each of the 500 presented here, the values are plotted or tabulated as data, and we found no statement in the paper or supplementary information that they were simulated.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "automated_sleuthing",
+        "fabricated-data-screen"
+      ],
+      "positions": {
+        "F6": 2
+      },
+      "related_models": [
+        "M2",
+        "M6"
+      ]
+    },
+    {
+      "id": "erc-science-europe-2026-research-evaluation-ai-era",
+      "title": "Research evaluation in the era of AI: Workshop summary report",
+      "authors": "Bettina Trueb",
+      "year": 2026,
+      "date": "2026-12-09",
+      "venue": "European Research Council and Science Europe",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://erc.europa.eu/system/files/2026-12/Public%20report%20Research%20evaluation%20in%20the%20AI%20era-FINAL.pdf",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "submission_triage"
+      ],
+      "summary": "Summary of a workshop in Brussels on 17–18 September 2026, held under the Chatham House Rule, at which the European Research Council and Science Europe brought together senior representatives of more than 40 research-funding and research-performing organizations. Among organizations that reported rising application numbers, increases ranged from around 30% to more than 75% over recent years. Asked whether more uniformly polished proposals make quality harder to detect in their own schemes, 9 participants said yes, 11 no and 19 were unsure; participants broadly agreed that the evidence is still thin, and the report says it is unclear how much of any change is due to AI. About half of the organizations were exploring AI in evaluation, but only six were using it, all for narrowly defined tasks, and all that addressed the point said funding decisions are taken by humans alone. The report warns that if AI-assisted triage removes proposals before expert review, that is in effect the funding decision for those applicants. The counts are unattributed answers from participants.",
+      "verbatim_excerpt": "Around half of the participating organisations reported exploring AI use at some stage of the evaluation process, but only six were already using it, all for narrowly defined tasks, and every organisation that addressed this point highlighted that funding decisions are exclusively taken by humans.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "funder-guidance",
+        "grant-funding",
+        "submission-deluge",
+        "triage-automation"
+      ],
+      "positions": {
+        "F2": 1
+      },
+      "related_models": [
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "id": "madrid-garcia-2026-ai-text-rheumatology-abstracts",
+      "title": "Detection of AI-generated text in titles and abstracts of fifteen rheumatology journals (2021-2026)",
+      "authors": "Alfredo Madrid-García, Beatriz Merino-Barbancho",
+      "year": 2026,
+      "date": "2026-12-08",
+      "venue": "arXiv",
+      "source_type": "preprint",
+      "discipline_scope": "biomed_lifesci",
+      "doi": null,
+      "arxiv_id": "2612.13497",
+      "pmid": null,
+      "url": "https://arxiv.org/abs/2612.13497",
+      "open_access": true,
+      "pipeline_stages": [
+        "writing",
+        "post_pub_audit"
+      ],
+      "summary": "Two commercial detectors were run on a stratified random sample of 3,150 abstracts from 15 rheumatology journals. Pangram flagged none of 600 abstracts from 2021–2022 as containing AI-generated text, then 1.0% in 2023, 3.3% in 2024, 16.0% in 2025 and 39.5% in 2026; GPTZero gave 43.7% for 2026, and the two detectors agreed on 93% of abstracts. In 2024–2026 the flagged share was 14.0% in the five highest-impact (first-quartile) journals and 24.3% in the five third-quartile journals studied. It was 23.1% where the first author's affiliation was in a country without an English-speaking majority and 10.6% elsewhere; none of the 432 abstracts from such countries in 2021–2022 had been flagged. The detectors cannot tell an abstract drafted by a model from one edited by a model, and the authors suggest structured disclosure, citing proposals that would have authors state, for each section and task, whether AI was used.",
+      "verbatim_excerpt": "Pangram classified 0 of 600 abstracts from 2021–2022 as containing AI-generated text, compared with 1.0% in 2023, 3.3% in 2024, 16.0% in 2025 and 39.5% in 2026.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "empirical_signal",
+        "corpus_estimation",
+        "language-barriers",
+        "detector_limits"
+      ],
+      "positions": {
+        "F3": -1,
+        "F4": 0
+      },
+      "related_models": [
+        "M2",
+        "M4"
+      ]
+    },
+    {
+      "id": "feng-2026-llm-assisted-writing-empirical-evaluation",
+      "title": "LLM-assisted writing deserves empirical evaluation",
+      "authors": "Xuan Zhong Feng, Yi Lin, Yiye Zhang, Chunhua Weng, Yifan Peng",
+      "year": 2026,
+      "date": "2026-12-08",
+      "venue": "npj Digital Medicine",
+      "source_type": "perspective_essay",
+      "discipline_scope": "biomed_lifesci",
+      "doi": "10.1038/s41746-026-03556-8",
+      "arxiv_id": "2608.22124",
+      "pmid": "43155116",
+      "url": "https://doi.org/10.1038/s41746-026-03556-8",
+      "open_access": true,
+      "pipeline_stages": [
+        "writing"
+      ],
+      "summary": "A Comment arguing that editors and evaluators should focus less on whether a language model helped write a manuscript and more on its scholarly quality and accountability, supported by the authors' own analysis of 69,209 health-informatics papers in PubMed. A classifier tuned for high precision, which by the figures in the authors' online methods document finds fewer than half (44%) of the abstracts labeled as LLM-written in its threshold-tuning data, labeled 2,673 of the 15,634 papers published from 1 December 2022 to 1 February 2026 as LLM-assisted. According to the supplementary tables, 72.7% of these had a first author based in a country where English is neither an official nor the predominant language, against 59.8% of the other papers from the same period. The flagged papers covered slightly fewer topics and cited more references. The authors say the patterns do not prove better science, and the classifier's error rate by author country is not reported.",
+      "verbatim_excerpt": "These patterns do not prove better science, but they support evaluating manuscripts by scholarly quality and accountability rather than by tool use.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "equity_gain",
+        "language-barriers",
+        "anti_disclosure_theatre",
+        "empirical_signal"
+      ],
+      "positions": {
+        "F3": 1,
+        "F4": 1,
+        "F5": 0
+      },
+      "related_models": []
+    },
+    {
+      "id": "bulla-2026-grant-evaluation-score-compression",
+      "title": "Can grant evaluation still distinguish scientific excellence?",
+      "authors": "Martin Bulla, James Wilsdon, Peter Mikula",
+      "year": 2026,
+      "date": "2026-12-08",
+      "venue": "PNAS",
+      "source_type": "empirical_study",
+      "discipline_scope": "cross_disciplinary",
+      "doi": "10.1073/pnas.2623433123",
+      "arxiv_id": null,
+      "pmid": "43153514",
+      "url": "https://doi.org/10.1073/pnas.2623433123",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "submission_triage"
+      ],
+      "summary": "In a PNAS Brief Report, the authors compiled public score distributions for the EU's Marie Skłodowska-Curie Actions Postdoctoral Fellowships across eight evaluation panels for 2018–2025. The 2025 call received 17,066 proposals, 64.6% more than in 2024. In 2025 the share scoring below the 70% quality threshold fell from about 20% in earlier years to about 5%, about one fifth scored 95% or more, and about 70% reached the 85% 'Seal of Excellence' mark, against about 40% before. The authors say the timing fits the broad adoption of large language models in proposal preparation or evaluation, but their data cannot separate these mechanisms, and changed evaluation procedures could also explain it. They argue that scores may come to measure conformity to expected form more than the quality of the idea. Human Frontier Science Program fellowships and grants, which first screen short Letters of Intent, showed similar full-proposal score distributions from 2022 to 2025, although applications rose by 26% and 43% in 2025; the authors note these scores cover only shortlisted proposals (117 and 70 in 2025). They set out three testable predictions, including stronger score compression under highly explicit, standardized scoring rubrics.",
+      "verbatim_excerpt": "Such score compression temporally aligns with the broad adoption of large language models, suggesting that AI use in proposal preparation and/or evaluation may be exposing a preexisting weakness of traditional evaluation systems. Our score-distribution data cannot distinguish between these mechanisms.",
+      "provenance": "europepmc_fulltext",
+      "stance_tags": [
+        "empirical_signal",
+        "grant-funding",
+        "timing-association",
+        "submission-deluge"
+      ],
+      "positions": {
+        "F4": -1,
+        "F5": -1
+      },
+      "related_models": []
+    },
+    {
+      "id": "garisto-fernandes-2026-prl-selectivity-generative-ai",
+      "title": "Editorial: Selectivity in the Age of Generative Artificial Intelligence",
+      "authors": "Robert Garisto, Rafael M. Fernandes",
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "Physical Review Letters",
+      "source_type": "editorial_comment",
+      "discipline_scope": "cross_disciplinary",
+      "doi": "10.1103/d8tq-vyd7",
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://doi.org/10.1103/d8tq-vyd7",
+      "open_access": true,
+      "pipeline_stages": [
+        "submission_triage",
+        "writing"
+      ],
+      "summary": "Editorial by the chief editor and a lead editor of Physical Review Letters on what generative AI means for the journal's selectivity. The journal's acceptance criteria stay the same, but where AI substantially speeds progress, achieving what used to be difficult may no longer meet them: the journal wants results that change the course of research. A result that AI makes easy can still qualify if it spurs significant new progress. Authors are advised not to submit a partial result that a simple query to the same model could supersede. Under the American Physical Society's policy all authors must be human, and a dedicated section of the paper must explain how AI was used and how the authors directed it and verified its output. The editors add that the rule on human authors is not meant to discourage manuscripts that make substantial use of AI.",
+      "verbatim_excerpt": "We also recommend that authors make the presentation of any AI-assisted results accessible to referees and readers alike and avoid submitting a partial result that could be easily superseded with a simple query to the same model.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "journal-policy",
+        "editorial-standards",
+        "human-accountability",
+        "ai-use-disclosure"
+      ],
+      "positions": {
+        "F1": -1,
+        "F3": -1,
+        "F7": -1
+      },
+      "related_models": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "neurips-2026-position-track-reflections",
+      "title": "Reflections on the NeurIPS 2026 Position Paper Track",
+      "authors": "Alex Lu, David Rügamer, Seth Lazar, Stan Hua, Kate Metcalf, Theo Murray (NeurIPS 2026 Position Paper Track chairs)",
+      "year": 2026,
+      "date": "2026-12-04",
+      "venue": "NeurIPS Blog",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cs_ml",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-position-paper-track/",
+      "open_access": true,
+      "pipeline_stages": [
+        "submission_triage",
+        "peer_review",
+        "citations",
+        "writing"
+      ],
+      "summary": "The chairs of the NeurIPS 2026 position paper track, which banned AI writing beyond peripheral edits, report on enforcement. Of 1,070 submissions, 177 were desk-rejected at once on Pangram 3 detector scores and 119 more had to provide evidence of human authorship; of these, 60 responded and 18 had the rejection overturned. A citation checker with manual review led to rejecting 89 papers with two or more confirmed hallucinated citations. The main track's watermark flagged 12 of this track's reviewers, while Pangram gave 427 of 2,222 reviews (19.2%) a probability of 0.9 or higher of AI writing, a discrepancy the chairs call concerning. They did not penalize those reviewers, since it was unclear whether they had uploaded submissions to an AI tool or only polished their language, but used the scores to weigh reviews, and on borderline papers drew on AI-use information that area chairs lacked. The chairs recommend a human-written rule enforceable by automated tools, and per-author submission caps. Some counts differ from the track's June post, unexplained.",
+      "verbatim_excerpt": "Across 2222 reviews, we identified 427 (19.2%) reviews with Pangram predicted probability of AI >= 0.9, and 134 (6%) with probability 1.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "policy-enforcement",
+        "detector_limits",
+        "due-process",
+        "hallucinated-citations"
+      ],
+      "positions": {
+        "F1": -2,
+        "F2": -1,
+        "F4": -2,
+        "F7": -1
+      },
+      "related_models": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "neurips-2026-main-track-review-reflections",
+      "title": "Reflections on the NeurIPS 2026 Main Track Review Process",
+      "authors": "Marc Deisenroth, Finale Doshi-Velez, Nika Haghtalab, David Rolnick, Jenna Wiens, Michael Ito, Shengpu Tang, Caroline Weis (NeurIPS 2026 program chairs)",
+      "year": 2026,
+      "date": "2026-12-04",
+      "venue": "NeurIPS Blog",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cs_ml",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "submission_triage",
+        "citations"
+      ],
+      "summary": "The NeurIPS 2026 main-track chairs report 30,709 valid submissions, 42% more than in 2025, with more single-author papers and eight people each submitting more than 20 first-author papers; the post does not attribute the rise to AI. Reviewers and area chairs were not allowed to use language models in the review process, except inside the conference's own experiment, and every submitted PDF carried an embedded instruction meant to leave three marker phrases in a model's output. The check, with manual verification, found 35 area chairs and 197 reviewers in violation, corresponding to 550 submissions desk-rejected for violating handbook policies, 185 of which would otherwise have been accepted. Papers with two or more hallucinated citations were rejected, and about 25 of 463 appeals were granted; the post gives no total for these rejections. Results of a randomized trial of AI-assisted reviewing are not yet reported. The chairs conclude that the review process must fundamentally change and expect limits on submissions per primary author and a first screening phase before full review.",
+      "verbatim_excerpt": "The review found 35 ACs (~1%) and 197 reviewers (~0.6%) in violation, corresponding to 550 desk rejected submissions (for violation of handbook policies), 185 of which would otherwise have been accepted.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "policy-enforcement",
+        "watermark-detection",
+        "hallucinated-citations",
+        "submission-deluge"
+      ],
+      "positions": {
+        "F2": 0,
+        "F4": -1,
+        "F7": -1
+      },
+      "related_models": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "wei-2026-second-opinions-or-echoes",
+      "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages",
+      "authors": "Yuxiang Wei, Sherry Ruan, Liwei Jiang, Qizhen Lan, Jonas Mueller",
+      "year": 2026,
+      "date": "2026-12-03",
+      "venue": "arXiv",
+      "source_type": "preprint",
+      "discipline_scope": "cs_ml",
+      "doi": null,
+      "arxiv_id": "2612.05742",
+      "pmid": null,
+      "url": "https://arxiv.org/abs/2612.05742",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review"
+      ],
+      "summary": "Panels of eight language models from eight model families reviewed 1,404 submissions to six editions of three machine-learning conferences (ICLR, NeurIPS and ICML, 2021–2025), and their output was compared with the recorded human process at each stage: review, rebuttal, discussion and area-chair decision. A single model agreed with human ratings about as well as another human did, but eight models together scored papers only as well as 2.4 to 3.0 human reviewers, because their errors were two to four times more correlated than human reviewers' errors. Pooled, the eight reviews missed 33–47% of the weaknesses that human reviewers had raised, as judged by a language model; the paper calls its check of that judge against two annotators, both authors, 'a descriptive comparison, not independent validation'. Errors here are departures from human ratings and official decisions, since peer review has no ground truth. The authors caution against end-to-end automated review and say scores and acceptance decisions should stay with humans.",
+      "verbatim_excerpt": "Individual LLMs agree with human ratings as well as other humans. Yet eight LLMs score papers only as well as 2.4–3.0 humans.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "empirical_signal",
+        "homogenization_warning",
+        "anti_full_automation",
+        "ai-peer-review"
+      ],
+      "positions": {
+        "F2": -1
+      },
+      "related_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "routledge-2026-plos-medicine-ai-policies",
+      "title": "Updated PLOS Medicine policies on the use of artificial intelligence",
+      "authors": "Daniel Routledge (on behalf of the PLOS Medicine Staff Editors)",
+      "year": 2026,
+      "date": "2026-12-02",
+      "venue": "PLOS Medicine",
+      "source_type": "editorial_comment",
+      "discipline_scope": "biomed_lifesci",
+      "doi": "10.1371/journal.pmed.1005305",
+      "arxiv_id": null,
+      "pmid": "43123916",
+      "url": "https://doi.org/10.1371/journal.pmed.1005305",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "writing",
+        "citations"
+      ],
+      "summary": "Editorial setting out PLOS Medicine's updated rules on AI for authors and reviewers. Reviewers may use AI only to improve the language, grammar and structure of their report; manuscripts and their summaries must not be uploaded to any AI tool, closed or internal systems included, and AI must not be used to evaluate a manuscript. Authors must disclose all AI use, language editing included, in the Methods section under an 'AI disclosure' subheading and in the cover letter, naming the tool, version and task. The journal discourages using generative AI to prepare reference lists. Failure to disclose may be treated as misrepresentation and can lead to rejection, correction or retraction. The editorial does not say how compliance will be checked.",
+      "verbatim_excerpt": "Manuscripts, manuscript summaries, and other submitted content are confidential and must not be uploaded to LLMs or other AI tools, including closed or internal systems. AI must not be used to evaluate manuscripts.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "journal-policy",
+        "human_review_sanctuary",
+        "confidentiality",
+        "ai-use-disclosure"
+      ],
+      "positions": {
+        "F2": -2,
+        "F3": -2
+      },
+      "related_models": [
+        "M4"
+      ]
+    },
+    {
+      "id": "klotz-kranz-2026-reproducing-catching-issues",
+      "title": "Reproducing and Catching Issues: Students vs AI Agents",
+      "authors": "Philipp Klotz, Sebastian Kranz",
+      "year": 2026,
+      "date": "2026-12-02",
+      "venue": "Journal of Reproducible Statistics",
+      "source_type": "empirical_study",
+      "discipline_scope": "cross_disciplinary",
+      "doi": "10.68365/jrepstat.2026.19",
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://doi.org/10.68365/jrepstat.2026.19",
+      "open_access": true,
+      "pipeline_stages": [
+        "post_pub_audit",
+        "peer_review"
+      ],
+      "summary": "Students at one university who reproduced published economics articles for their theses had noted problems; the authors verified 18 in 13 articles: 8 errors and 10 documentation gaps. A coding agent running locally hosted open-weight models then received each article and its reproduction package, without the students' work. Over four runs it reported 1 to 3 of the 8 errors and 5 to 9 of the 10 gaps; of the five errors missed in every run, three show only when the article's description is compared with code that reproduces the published numbers, and two involve a table no code produces or wrong significance stars. Adding one prompt sentence, written after the first run's misses, raised one model's count of issues found from 7 to 11. The study counts only which of the students' issues the agent found, and one author coded all matches without blinding. The article says its journal uses AI-generated reports from 'synthetic reviewer personas'; its peer-review record shows engine-written reports and decisions signed by a named editor.",
+      "verbatim_excerpt": "In four runs with two prompts and three models, the agent reports 1 to 3 of the 8 errors and 5 to 9 of the 10 gaps. Five errors are missed in all runs.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "replication-audit",
+        "executable_verification",
+        "capability_gap",
+        "empirical_signal"
+      ],
+      "positions": {
+        "F6": 0,
+        "F2": 0
+      },
+      "related_models": [
+        "M1",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "manganello-ragusa-2026-disclosure-documentation-provenance-review",
+      "title": "Disclosure, Documentation and Provenance of Generative AI Use in Scholarly Research: A Rapid Review",
+      "authors": "Flavio Manganello, Martina Ragusa",
+      "year": 2026,
+      "date": "2026-12-01",
+      "venue": "Publications",
+      "source_type": "empirical_study",
+      "discipline_scope": "cross_disciplinary",
+      "doi": "10.3390/publications14040084",
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://doi.org/10.3390/publications14040084",
+      "open_access": true,
+      "pipeline_stages": [
+        "writing",
+        "publishing_model"
+      ],
+      "summary": "A rapid review of 70 publications (published 2023 to 2026) plus 13 policy records from publishers and editorial bodies, on how use of generative AI in research is to be reported. An author's declaration was the main mechanism in 45 of the 70 publications and in 10 of the 13 policies. Records of AI use beyond the declaration (documentation or metadata) appeared in 46 publications, in almost all cases kept by the authors themselves; nine discussed systems that capture or verify AI use independently of the authors, and only one captured provenance automatically during the work. All 70 publications place responsibility on individuals, 65 also on journals or publishers, and 20 on institutions; institutional and funder policies were not reviewed. The authors call this statement-bound accountability: the evidence of AI use is what authors declare. A language model (Claude Opus 5.5) gave a second check on 1,126 of 1,253 database records and screened the 292 citation-search records, with every final decision made by a person, as the paper discloses.",
+      "verbatim_excerpt": "The declaration of AI use was the main device in 45; documentation appeared in 41 and metadata in 21, as author-kept records, and provenance captured independently of the authors appeared in 1.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "ai-use-disclosure",
+        "process-provenance",
+        "statement-content",
+        "evidence-synthesis"
+      ],
+      "positions": {
+        "F3": -1
+      },
+      "related_models": [
+        "M4"
+      ]
+    },
+    {
+      "id": "lms-2026-artificial-intelligence-policy",
+      "title": "Artificial Intelligence Policy",
+      "authors": "London Mathematical Society",
+      "year": 2026,
+      "date": "2026-12",
+      "venue": "London Mathematical Society",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://www.lms.ac.uk/publications/policies/AI",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "writing"
+      ],
+      "summary": "The London Mathematical Society's AI policy for its journals, updated in December 2026. The Society will consider papers whose research used AI in any manner, and the extent of AI use does not count in quality assessment, provided all AI use is described in a Methodology section. That section must describe any substantial use of computing and AI tools, with tool name and model number, or state that there was none; submissions without it are returned for revision or may be rejected. Reviewers and editors may use AI tools on manuscripts if the tool's terms rule out training on the material and claim no rights over it, but AI may not make the overall assessment of quality and interest. Authors who used no AI may choose a fully human review. Internet Archive copies captured on 16 November 2025, 15 April, 10 September and 24 November 2026 (the last marked 'Updated October 2026') called uploading a manuscript for review to an AI tool misconduct; the page has no change log.",
+      "verbatim_excerpt": "Authors who have not used AI in their research, nor in the preparation of their paper, may elect at the point of submission to have a fully human review process. Reviewers and editors must respect the choice of authors with respect to AI use.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "journal-policy",
+        "methods-disclosure",
+        "pro_hybrid_review",
+        "ai-use-disclosure"
+      ],
+      "positions": {
+        "F2": 1,
+        "F3": -2,
+        "F1": -1
+      },
+      "related_models": [
+        "M1",
+        "M4"
+      ]
+    },
     {
       "id": "ilter-2026-phantom-citations-reaudit",
       "title": "Phantom Citations or Phantom Detectors? A Source-Level Re-Audit of Reference Integrity in AI Survey Papers",
@@ -559,6 +1308,44 @@
       },
       "related_models": [
         "M4"
+      ]
+    },
+    {
+      "id": "icml-2026-peer-review-policies-icml-2027",
+      "title": "New Peer Review Policies for ICML 2027",
+      "authors": "Furong Huang, Julien Mairal, Courtney Paquette, Weijie Su, Andrew Gordon Wilson, Gautam Kamath (ICML 2027 chairs)",
+      "year": 2026,
+      "date": "2026-11-24",
+      "venue": "ICML Blog",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cs_ml",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://blog.icml.cc/2026/11/24/new-peer-review-policies-for-icml-2027/",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "submission_triage"
+      ],
+      "summary": "The ICML 2027 program chairs announce one rule on language models for all reviewers, replacing the two policies that ICML 2026 let reviewers choose between. Reviewers may use privacy-compliant models to understand a paper and related work and to polish their reviews; delegating judgment or critique, or having a model write the full review, is not allowed. The chairs say one policy simplifies the review process and minimizes confusion, and they cite a study of ICML 2026 finding that the permitted uses had broad support even among authors and reviewers who chose the other policy, and that the choice of policy appeared to have minimal effect on paper outcomes. Every paper must carry an AI disclosure statement, and AI use should not by itself count for or against a submission. Area chairs can now reject papers before reviewers are assigned, with confirmation by a senior area chair, to spare reviewers worn down by low-quality work, and each author may appear on at most 20 submissions.",
+      "verbatim_excerpt": "Reviewers will be allowed to use privacy-compliant LLMs to assist in understanding the paper and related works, as well as polishing reviews. Delegating judgement and critique to the LLM, or using it to, e.g., write the full review, is not allowed.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "conference-governance",
+        "journal-policy",
+        "ai-use-disclosure",
+        "submission-caps"
+      ],
+      "positions": {
+        "F2": 0,
+        "F3": -1,
+        "F4": -1,
+        "F7": -1
+      },
+      "related_models": [
+        "M1",
+        "M3"
       ]
     },
     {
@@ -632,6 +1419,43 @@
       ]
     },
     {
+      "id": "lean-fro-mathlib-2026-verification-riemann-hypothesis",
+      "title": "Lean verification of the Riemann Hypothesis",
+      "authors": "Lean FRO and Mathlib Initiative",
+      "year": 2026,
+      "date": "2026-11-21",
+      "venue": "Lean community blog",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "open_access": true,
+      "pipeline_stages": [
+        "publishing_model",
+        "post_pub_audit"
+      ],
+      "summary": "Joint statement by the Lean FRO and the Mathlib Initiative on Levent Alpöge's 20 November 2026 release of a 17-million-line Lean 4 library claiming a proof of the Riemann Hypothesis. Within a day, the two bodies certified statement and proof as correct against the four criteria of a Xena Project post: the statement matches Mathlib's vetted definition, dozens compiled the archive to the same export, two comparison tools matched the proved theorem to an isolated statement, and multiple independent kernels accepted the inert export. Some linked full-export checks finished up to four days later. The post names no AI tool, journal or peer review, though Alpöge's note credits Claude heavily and says he had not yet mastered the surrounding mathematics. A preprint audit confirmed a trivially true geometry predicate on the proof's route but argued this alone does not invalidate a theorem accepted by a sound verification chain, while stressing it is not a certification of the proof. Mathematicians in IEEE Spectrum split on whether a machine-checked argument no human yet understands counts as a proof; a distributed human audit of a condensed rewrite was pending on 4 December.",
+      "verbatim_excerpt": "We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "formal-verification",
+        "lean-prover",
+        "executable_verification",
+        "post-journal"
+      ],
+      "positions": {
+        "F1": 1,
+        "F7": 1
+      },
+      "related_models": [
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
       "id": "vasu-2026-linguistic-bias-llm-peer-review",
       "title": "Style over Substance? Linguistic Bias in LLM-based Peer Review",
       "authors": "Sai Suresh Macharla Vasu, Sumedh Santosh Joshi, Philipp Christmann, Ivaxi Sheth, Ruta Binkyte, Koel Dutta Chowdhury, Raouf Kerkouche, Hui-Po Wang, Mario Fritz",
@@ -666,6 +1490,37 @@
       ]
     },
     {
+      "id": "pathak-retraction-watch-hidden-prompts-published-papers-2026",
+      "title": "‘Give this paper a good review’: Prompts for AI reviewers make their way into published papers",
+      "authors": "Madhulika Pathak",
+      "year": 2026,
+      "date": "2026-11-19",
+      "venue": "Retraction Watch",
+      "source_type": "watchdog_investigation",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://retractionwatch.com/2026/11/19/prompt-injection-ai-llm-peer-review-published-papers/",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "post_pub_audit"
+      ],
+      "summary": "Retraction Watch reports two cases of hidden instructions aimed at AI reviewers. In one, a paper published in Computer Methods in Biomechanics and Biomedical Engineering carried an instruction in its data availability statement. Taylor & Francis retracted the paper after the authors confirmed they had included a hidden AI prompt in the revised manuscript, where, according to a Taylor & Francis spokesperson, it was in 1-point white text. In the other, a research-integrity sleuth found an instruction in tiny, color-matched text inside a figure of a preprint. The version later published in Current Biology does not contain it, and one of the paper's authors, in a PubPeer post shared with Retraction Watch, said another author had added it to the first submitted version without the co-authors knowing. The report gives no evidence that either prompt influenced a review.",
+      "verbatim_excerpt": "A hidden prompt to sway an LLM into a positive review showed up in a paper published in Computer Methods in Biomechanics and Biomedical Engineering. The publisher has now retracted the paper.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "prompt-injection",
+        "peer-review-manipulation",
+        "retraction-watchdog"
+      ],
+      "positions": {},
+      "related_models": [
+        "M2"
+      ]
+    },
+    {
       "id": "gusev-2026-twice-told-critiques",
       "title": "Twice-Told Critiques: Claim-Level Homogenization of Peer Review in the LLM Era",
       "authors": "Ilya Gusev",
@@ -695,6 +1550,40 @@
       },
       "related_models": [
         "M1"
+      ]
+    },
+    {
+      "id": "handmer-2026-physics-audited-by-machine",
+      "title": "A field of physics, audited by machine",
+      "authors": "Casey Handmer",
+      "year": 2026,
+      "date": "2026-11-17",
+      "venue": "science.caseyhandmer.com",
+      "source_type": "watchdog_investigation",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://science.caseyhandmer.com/physics/",
+      "open_access": true,
+      "pipeline_stages": [
+        "post_pub_audit",
+        "peer_review"
+      ],
+      "summary": "An AI audit of theoretical astrophysics on a personal website, built around the papers of one Caltech group in which the author did a PhD. Claude Opus sessions re-derived equations, rebuilt numbers and tested claims in the group's 200 most-cited papers from 2006 to 2019; of 112 problems that at least three later papers relied on, a second session upheld 56. The same check on 459 more still-cited papers, mostly picked by a cheaper first read, brought the total to 872 errors upheld by a second AI session, in 433 papers. Thirteen errors found in preprints were gone from the journal version and 56 remained, from which the author estimates that peer review removes about one error in five. Of the 872 errors, 159 were copied into at least one later paper and 47 were ever criticized in print. No person checked the errors: in a test, a third session seeing only the paper and passage upheld 33 of 40. The papers and errors are named on the site.",
+      "verbatim_excerpt": "No person has checked any of them. As a test, 40 drawn at random went to a third session that saw only the paper and the passage: it found 33 of the 40 wrong, so some named here will not survive scrutiny.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "automated_sleuthing",
+        "legacy-literature-audit",
+        "unreviewed-public-flags"
+      ],
+      "positions": {
+        "F6": 2,
+        "F7": 1
+      },
+      "related_models": [
+        "M6"
       ]
     },
     {
@@ -964,6 +1853,38 @@
       "verbatim_excerpt": "Individuals are allowed to author or co-author no more than three submissions to AJPS in any twelve month time period. Note that this is a rolling twelve month time period, and not a calendar year."
     },
     {
+      "id": "handmer-2026-auditing-economics",
+      "title": "Auditing economics without fear or favour",
+      "authors": "Casey Handmer",
+      "year": 2026,
+      "date": "2026-11-02",
+      "venue": "science.caseyhandmer.com",
+      "source_type": "watchdog_investigation",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://science.caseyhandmer.com/economics/",
+      "open_access": true,
+      "pipeline_stages": [
+        "post_pub_audit"
+      ],
+      "summary": "An AI audit of economics papers on a personal website that re-checks a published AI audit of 138 works by two economists and co-authors. Blind re-audits by Claude Opus agents found the same tilt toward overstatement but fewer major problems: of 94 matched problems the published audit called major, the re-audit agreed on major in 35. One published-audit model is the same, so the re-audit does not test its habits. In the 131 papers it could read, 16 had a major error confirmed by an AI verifier and by hand. Among 81 highly cited papers drawn at random within 46 hand-chosen groups, 16 had a verified major error; across the survey, 211 problems graded major by single models fell to 71 after an AI verifier and, for about two in five, a hand check. Errors mostly overstated each paper's thesis (the page expects some imbalance from the method), with no reliable left–right difference. The page does not say whether named authors were notified; the site's audit playbook calls for notice.",
+      "verbatim_excerpt": "A raw \"major\" count from a single model audit overstates by about 3×. Verification changes how many errors count. It does not change which way they point.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "automated_sleuthing",
+        "audit-false-alarms",
+        "ai-audits-ai"
+      ],
+      "positions": {
+        "F6": 1
+      },
+      "related_models": [
+        "M6"
+      ]
+    },
+    {
       "id": "weaver-2026-surgery-peer-review-paradox",
       "title": "The peer review paradox: How artificial intelligence is increasing the burden of scientific peer review",
       "authors": "M. Libby Weaver",
@@ -1031,6 +1952,77 @@
       "related_models": [
         "M4",
         "M7"
+      ]
+    },
+    {
+      "id": "tri-agency-canada-2026-guidance-ai-grant-proposals",
+      "title": "Guidance on the use of Artificial Intelligence in the development and review of research funding applications",
+      "authors": "Canadian Institutes of Health Research, Natural Sciences and Engineering Research Council of Canada, Social Sciences and Humanities Research Council of Canada, Canada Foundation for Innovation",
+      "year": 2026,
+      "date": "2026-10-30",
+      "venue": "Government of Canada (science.gc.ca)",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://www.science.gc.ca/site/science/en/interagency-research-funding/policies-and-guidelines/guidance-use-artificial-intelligence-development-and-review-research-grant-proposals",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "writing"
+      ],
+      "summary": "Guidance from four Canadian research funders (CIHR, NSERC, SSHRC and the Canada Foundation for Innovation), developed after a public consultation in 2024 and last modified on 30 October 2026. Applicants may use generative AI to prepare funding applications, which the agencies say can help non-native speakers of Canada's two official languages; applicants stay accountable for the content, and the accompanying FAQ says they need not disclose the use. An archived copy of the earlier FAQ, dated 28 July 2025 and captured on 29 October 2026, says the agencies had removed a mandatory requirement to disclose AI use because it could cause uncertainty, inconsistency and an unnecessary administrative burden, and would be resource-intensive and challenging to enforce. Reviewers may not use generative AI tools to review applications, whether the tools are public, online, or bought and run by their own institution. An earlier guidance page (dated 6 January 2026, archived 20 August 2026) prohibited only publicly available online tools; the current page does not mention the change.",
+      "verbatim_excerpt": "Therefore, the use of publicly available, online, or institutionally procured and deployed generative AI tools for reviewing funding applications is strictly prohibited.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "funder-guidance",
+        "human_review_sanctuary",
+        "confidentiality",
+        "grant-funding"
+      ],
+      "positions": {
+        "F2": -2,
+        "F3": 1
+      },
+      "related_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "cope-doaj-oaspa-wame-2026-principles-transparency-v5",
+      "title": "Principles of transparency and best practice in scholarly publishing",
+      "authors": "Committee on Publication Ethics (COPE), DOAJ, Open Access Scholarly Publishing Association (OASPA), World Association of Medical Editors (WAME)",
+      "year": 2026,
+      "date": "2026-10-29",
+      "venue": "DOAJ",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://doaj.org/bestpractice",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "writing",
+        "publishing_model"
+      ],
+      "summary": "Version 5 of the joint principles of COPE, DOAJ, OASPA and WAME, published on 29 October 2026; DOAJ says they complement its own criteria, and its announcement says COPE and WAME use them as membership requirements. It adds AI: the 2022 version, read on OASPA's site, did not mention it. Journals must state their policy on authors' use of AI to correct or generate content, and how that use should be disclosed, and whether peer reviewers may use AI and whether they must disclose that use. Under editorial assessment, the principles also list whether editors or staff use AI or automated tools for screening, corrections, editorial comments or revision requests, which DOAJ's announcement describes as transparency about that use, and they make editors solely responsible for accepting or rejecting a manuscript. They leave the content of each policy to journals: on authorship they say the current consensus is that AI cannot be an author, and that a journal accepting AI as an author should say so.",
+      "verbatim_excerpt": "Journals must state their policy on use of AI by authors for content correction and generation (including, but not limited to, development of study design, methods, results, data analysis, generation of figures and tables, introduction, discussion, and citations), and how that should be disclosed.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "journal-policy",
+        "ai-use-disclosure",
+        "reporting-requirement",
+        "editorial-standards"
+      ],
+      "positions": {
+        "F2": 0,
+        "F3": -1
+      },
+      "related_models": [
+        "M4"
       ]
     },
     {
@@ -1423,6 +2415,40 @@
       },
       "related_models": [
         "M4"
+      ]
+    },
+    {
+      "id": "contaldi-2026-arxiv-preprint-growth-break",
+      "title": "Is the arXiv Apocalypse upon us? A break in preprint growth coincident with agentic AI",
+      "authors": "Carlo R. Contaldi",
+      "year": 2026,
+      "date": "2026-10-25",
+      "venue": "arXiv",
+      "source_type": "preprint",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": "2610.34449",
+      "pmid": null,
+      "url": "https://arxiv.org/abs/2610.34449",
+      "open_access": true,
+      "pipeline_stages": [
+        "submission_triage",
+        "writing"
+      ],
+      "summary": "Using only arXiv submission counts and metadata, the author finds that submissions with no computer-science listing have run 17.1% above their earlier trend since December 2025, while the AI categories cs.AI and cs.CL show no excess; total submissions reached a record 40,363 in September 2026. The excess is largest in mathematics, where, between September 2025 and September 2026, 67% of the growth came from more distinct authors, 18% from more papers per author and 15% from smaller author teams. From January–September 2025 to the same months of 2026, solo-authored papers rose by 70% in mathematics and 71% in condensed matter. arXiv capped new submissions at two per submitter per month from October 2026, which the author expects to reduce volume only modestly. The link to agentic AI rests on timing and on a gradient from formal and theoretical fields to experimental ones; the study cannot identify AI-made papers or assess their quality. Claude Opus 5.5 did the analysis and first draft under the author's direction, the paper states.",
+      "verbatim_excerpt": "In mathematics the increase is distributed across subfields and authors, two-thirds of it arising from a larger number of distinct authors rather than from a few prolific submitters.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "empirical_signal",
+        "submission-deluge",
+        "timing-association",
+        "preprint-policy"
+      ],
+      "positions": {
+        "F4": -1
+      },
+      "related_models": [
+        "M3"
       ]
     },
     {
@@ -1940,6 +2966,39 @@
       ]
     },
     {
+      "id": "gallegos-retraction-watch-openai-withdraws-math-preprints-2026",
+      "title": "OpenAI withdraws three preprints a day after releasing 722 manuscripts on unsolved math problems",
+      "authors": "Alicia Gallegos",
+      "year": 2026,
+      "date": "2026-10-08",
+      "venue": "Retraction Watch",
+      "source_type": "watchdog_investigation",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/",
+      "open_access": true,
+      "pipeline_stages": [
+        "publishing_model",
+        "post_pub_audit"
+      ],
+      "summary": "Retraction Watch reports that on 6 October 2026 OpenAI posted 722 manuscripts in a GitHub repository, describing purported progress on 372 mathematics problems by an internal AI model, and withdrew three the next day: a sign error invalidated an argument in one manuscript and a construction that two others depended on. Fourteen further manuscripts were revised. A company spokesperson said the errors were found during an audit, that the company's collaborators at the Advisory Group on Mathematics and Artificial Intelligence had recommended releasing the results without waiting for full formalization, and that roughly half of the results were released unconfirmed. A Cornell mathematician quoted in the report expected more errors and said OpenAI should have announced the Lean-verified manuscripts first. An MIT mathematician called the quick withdrawal responsible but said OpenAI would need to do much more to regain mathematicians' trust. The manuscripts were posted and withdrawn in the company's own repository, and the report mentions no journal.",
+      "verbatim_excerpt": "The OpenAI spokesperson told us the company’s collaborators at the Advisory Group on Mathematics and Artificial Intelligence recommended releasing the results without waiting for “full formalization,” and that roughly 50% of the results were released unconfirmed.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "autonomous-authorship",
+        "self-correction",
+        "post-journal",
+        "formal-verification"
+      ],
+      "positions": {},
+      "related_models": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
       "id": "krumholz-2026-jacc-ai-medical-writing",
       "title": "AI in Medical Writing: Why JACC Does Not Require Disclosure",
       "authors": "Harlan M. Krumholz",
@@ -2377,6 +3436,40 @@
       ]
     },
     {
+      "id": "thelwall-2026-scoring-grant-applications-llms",
+      "title": "Scoring Grant Applications with Large Language Models",
+      "authors": "Mike Thelwall, David Pride, Francesco Osborne, Angelo Salatino, Petr Knoth, Gloria Iyawa, Oluwaremilekun Yusuf",
+      "year": 2026,
+      "date": "2026-09-21",
+      "venue": "arXiv",
+      "source_type": "preprint",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": "2609.25327",
+      "pmid": null,
+      "url": "https://arxiv.org/abs/2609.25327",
+      "open_access": true,
+      "pipeline_stages": [
+        "peer_review",
+        "submission_triage"
+      ],
+      "summary": "UK Research and Innovation shared the vision and approach sections of 2,267 proposals from four 2023 open calls of two research councils, with reviewer and panel scores, in a secure offline environment where six open-weight language models, as the funder required, scored each proposal. The best configuration, Gemma 3 27B averaged over ten prompts, had a mean rank correlation of 0.26 with average reviewer scores (moderate, in the authors' terms) and 0.17 with average panel scores (weak). Against individual reviewers it reached 0.19, where two reviewers of the same proposal reached 0.24; against individual panel members, who scored only shortlisted proposals, it reached 0.14, where two panel members reached 0.38. Converting a second correlation measure, the authors estimate that choosing the better of two proposals by model score would match the experts' average 57–61% of the time, against 50% by chance. They find the correlations too weak to replace expert review at the panel stage and suggest the scores might flag the weakest proposals early or replace one reviewer.",
+      "verbatim_excerpt": "Gemma 3 27B had weak rank correlations with average panel member scores (mean rho=0.17), with lower average correlations with individual panellists (mean rho=0.14), which is substantially lower than the inter-panellist correlation (mean rho=0.38).",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "empirical_signal",
+        "grant-funding",
+        "pro_ai_triage",
+        "ai-vs-human-review"
+      ],
+      "positions": {
+        "F2": 1
+      },
+      "related_models": [
+        "M1"
+      ]
+    },
+    {
       "id": "lambert-x-2026-llm-supervised-peer-review",
       "title": "Nathan Lambert on LLM-supervised peer review: “If we don’t solve it the academic institutions are toast”",
       "authors": "Nathan Lambert (@natolambert)",
@@ -2556,7 +3649,7 @@
       "pipeline_stages": [
         "peer_review"
       ],
-      "summary": "ICML 2026 randomly switched 10% of the 16,877 main-track papers whose authors allowed LLM-assisted review (1,686 papers) to a no-LLM policy, and randomly assigned a subset of reviewers willing to work under either policy. The policy made almost no difference to acceptance (27.0% vs 26.5%), scores or reviewer confidence; reviews under the permissive policy were 5.5–7% longer. In an anonymous survey (1,486 responses), 22.5% of reviewers under the ban said they had used an LLM anyway, and 36.5% under the permissive policy reported at least one disallowed use.",
+      "summary": "ICML 2026 randomly switched 10% of the 16,877 main-track papers whose authors allowed LLM-assisted review (1,686 papers) to a no-LLM policy, and randomly assigned a subset of reviewers willing to work under either policy. The policy made almost no difference to acceptance (27.0% vs 26.5%), scores or reviewer confidence; reviews under the permissive policy were 5.5–7% longer. In an anonymous survey (1,486 responses), 22.5% of reviewers under the ban said they had used an LLM anyway, and 36.5% under the permissive policy reported at least one disallowed use. ICML's chairs cited the study when they adopted the permissive policy for all reviewers at ICML 2027.",
       "verbatim_excerpt": "Policy assignment had near-zero effects on final paper decisions, paper scores, and reviewer confidence, although reviews under the permissive policy were 5.5-7% longer.",
       "provenance": "arxiv_api",
       "stance_tags": [
@@ -2640,6 +3733,74 @@
       },
       "related_models": [
         "M3"
+      ]
+    },
+    {
+      "id": "oup-2026-disclosing-ai-use-academic-research",
+      "title": "Disclosing AI use in academic research: A global study by Oxford University Press",
+      "authors": "Oxford University Press",
+      "year": 2026,
+      "date": "2026-09-10",
+      "venue": "Oxford University Press",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://fdslive.oup.com/www.oup.com/Group_comms/pdf/Disclosing_AI_use_in_academic_research.pdf",
+      "open_access": true,
+      "pipeline_stages": [
+        "writing",
+        "peer_review"
+      ],
+      "summary": "A publisher's online survey of academic researchers, run in April 2026, with 2,606 usable responses; the report does not describe how respondents were recruited, and 43% were based in the United States. Among those who had published a journal article in the past 12 months, OUP's calculation from several survey questions puts 48% as not having used AI in the manuscript, 46% as having used it without fully disclosing it and 6% as having disclosed it fully. The middle group includes authors who were never asked: 42% of all recent journal authors said a journal had asked them to state their AI use. Three-quarters of respondents (74%) said it is unclear what AI use should be disclosed, and 44% were concerned that disclosure would negatively affect how others see their work. Among recent journal reviewers, the same calculation gives 72% with no AI use and 25% with use not fully disclosed. In the accompanying press release, OUP said it had updated its AI guidelines for authors and editors.",
+      "verbatim_excerpt": "Similarly to book authors, whilst around half of journal authors had not used AI in their manuscript development, those who had were unlikely to have fully disclosed all of their AI use.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "disclosure-gap",
+        "disclosure-stigma",
+        "reviewer-survey",
+        "private-disclosure-data"
+      ],
+      "positions": {
+        "F3": -1
+      },
+      "related_models": [
+        "M4"
+      ]
+    },
+    {
+      "id": "saad-ting-2026-astronomy-papers-language-model-assistance",
+      "title": "More than half of recent astronomy papers are written with language-model assistance",
+      "authors": "Serat M. Saad, Yuan-Sen Ting",
+      "year": 2026,
+      "date": "2026-09-09",
+      "venue": "arXiv",
+      "source_type": "preprint",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": "2609.10664",
+      "pmid": null,
+      "url": "https://arxiv.org/abs/2609.10664",
+      "open_access": true,
+      "pipeline_stages": [
+        "writing",
+        "post_pub_audit"
+      ],
+      "summary": "The authors fit a statistical model to marker-word counts in the full text of 207,111 astrophysics preprints from 2015 to mid-2026, calibrated on 392 papers whose authors declare language-model use. It estimates that 54% of 2025 papers carry a language-model trace (95% statistical interval 46–62%; other assumptions about how often these words would appear without model use could raise it by up to 26 points, and the variants tested stay at or above 36%), up from 20% in 2024. Only 0.81% of 2025 papers declare such use, one declaration per 66 papers with a trace. Nearly all declarations name grammar, clarity or language editing as the purpose, and the authors say their figure is the share of papers in which a model played some part in the writing; it does not measure papers written by a model. The authors do not read the gap as misconduct; they argue that detection-based enforcement cannot work, since the trace is fading, and that removing the stigma around declared editing would encourage declaration.",
+      "verbatim_excerpt": "More than half of recent astro-ph papers therefore carry a language-model trace, while only 0.81% of 2025 papers disclose it, one declaration for every ∼66 papers with a trace.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "empirical_signal",
+        "corpus_estimation",
+        "disclosure-gap",
+        "detector_limits"
+      ],
+      "positions": {
+        "F3": 1
+      },
+      "related_models": [
+        "M2"
       ]
     },
     {
@@ -3314,6 +4475,42 @@
       ]
     },
     {
+      "id": "flanagin-2026-jama-network-updated-author-ai-guidance",
+      "title": "Updated Guidance for Author Use of AI in Medical Publication",
+      "authors": "Annette Flanagin, Roy H. Perlis, Kirsten Bibbins-Domingo",
+      "year": 2026,
+      "date": "2026-08-10",
+      "venue": "JAMA",
+      "source_type": "editorial_comment",
+      "discipline_scope": "biomed_lifesci",
+      "doi": "10.1001/jama.2026.16613",
+      "arxiv_id": null,
+      "pmid": "42574208",
+      "url": "https://doi.org/10.1001/jama.2026.16613",
+      "open_access": false,
+      "pipeline_stages": [
+        "writing",
+        "citations"
+      ],
+      "summary": "In an editorial published online on 10 August 2026, three editors of JAMA and the JAMA Network update the journals' guidance for authors on AI use. They write that disclosure policies cannot stem the tide of AI-generated submissions with little or no scholarly or clinical value. They report receiving manuscripts with inaccurate or nonexistent references, and marked increases in submissions of Opinion articles and Letters to the Editor, calling them often formulaic; no numbers are given. The guidance does not permit AI to draft Opinion manuscripts, Letters to the Editor or online Comments, and AI-made or AI-altered clinical images, video and audio are barred unless part of a disclosed research design. On references, the Table rates AI use 'Discouraged', while the Box says AI 'should not be used to generate or format references'. Literature search, manuscript preparation and translation are allowed if disclosed; the Acknowledgment should name the tool, version, manufacturer, dates of use, and how and on which portions AI was used. The Table also rules out AI in peer review, where entering a manuscript into an external AI tool breaches confidentiality, and in authors' responses to reviewers.",
+      "verbatim_excerpt": "Thus, we have revised our guidance to authors to inform them that use of AI, including LLMs, to draft Opinion manuscripts, Letters to the Editor, and online Comments is not permitted.",
+      "provenance": "publisher_html",
+      "stance_tags": [
+        "journal-policy",
+        "ai-use-disclosure",
+        "hallucinated-citations",
+        "letters-to-the-editor"
+      ],
+      "positions": {
+        "F1": -1,
+        "F3": -1,
+        "F4": -1
+      },
+      "related_models": [
+        "M4"
+      ]
+    },
+    {
       "id": "stokel-walker-2026-ai-agents-checking-literature",
       "title": "AI agents are checking the scientific literature — and spotting decades-old errors",
       "authors": "Chris Stokel-Walker",
@@ -3878,6 +5075,42 @@
       ]
     },
     {
+      "id": "aps-2026-updated-ai-policy-journals",
+      "title": "American Physical Society releases updated AI policy for APS journals",
+      "authors": "American Physical Society",
+      "year": 2026,
+      "date": "2026-06-17",
+      "venue": "APS News",
+      "source_type": "institutional_experiment",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://www.aps.org/about/news/2026/06/releases-updated-ai-policy-journals",
+      "open_access": true,
+      "pipeline_stages": [
+        "writing",
+        "peer_review"
+      ],
+      "summary": "The American Physical Society announces a new AI policy for all its journals. The earlier policy let authors and reviewers use AI only to polish, condense and lightly edit text, with full disclosure. The new one allows substantive use in preparing manuscripts and reviewer reports, such as literature synthesis, data analysis, scientific reasoning, figure generation and translation, if the disclosure names the tool and version, how it helped, how it was directed and how its output was verified. According to the linked policy page, authors put this in an 'AI Use Disclosure' section and reviewers in a note to the editor; AI used to carry out the research is described in the methods, and AI use for figures should be explained in the figure caption. The policy page adds that light editing need not be disclosed and AI cannot be an author; reviewers may use only tools whose terms exclude training on uploaded material, and editors only tools that the society manages and licenses. The policy page is undated.",
+      "verbatim_excerpt": "Previously, the Society allowed authors and reviewers to use AI tools in a limited capacity to polish, condense, and lightly edit manuscripts and reviewer reports with full disclosure. The new policy allows more substantive AI use in manuscript and report preparation — including tasks like literature synthesis, data analysis, scientific reasoning, figure generation, translation, and more — with disclosure.",
+      "provenance": "live_html",
+      "stance_tags": [
+        "journal-policy",
+        "ai-use-disclosure",
+        "materiality-threshold",
+        "methods-disclosure"
+      ],
+      "positions": {
+        "F2": 1,
+        "F3": -1
+      },
+      "related_models": [
+        "M1",
+        "M4"
+      ]
+    },
+    {
       "id": "santos-robens-nature-writing-is-thinking-2026",
       "title": "Writing is thinking: understanding the real risks of AI in scientific writing",
       "authors": "Ana Santos (featuring Jeffrey Robens)",
@@ -4085,7 +5318,7 @@
         "writing",
         "submission_triage"
       ],
-      "summary": "The NeurIPS 2026 position paper track required substantially human-written papers. With the Pangram detector at default settings, 28.2% of 969 submissions (971 in Table 1) received the maximum score; with 100-word text windows 2.16% did. The chairs announced desk rejection of 178 submissions (18.4%) and asked the authors of 123 (12.7%) for a version history. The chairs chose the 100-word windows, but the threshold table does not say which window size its scores use. None of 159 pre-ChatGPT FAccT 2022 papers scored 50% or more.",
+      "summary": "The NeurIPS 2026 position paper track required substantially human-written papers. With the Pangram detector at default settings, 28.2% of 969 submissions (971 in Table 1) received the maximum score; with 100-word text windows 2.16% did. The chairs announced desk rejection of 178 submissions (18.4%) and asked the authors of 123 (12.7%) for a version history. The chairs chose the 100-word windows, but the threshold table does not say which window size its scores use. None of 159 pre-ChatGPT FAccT 2022 papers scored 50% or more. The chairs' December 2026 report gives final counts of 177 desk rejections and 119 submissions asked for evidence of human authorship, of which 18 had the desk rejection overturned on appeal.",
       "verbatim_excerpt": "Authors whose submissions show significant AI involvement must provide an audit trail that clearly demonstrates that they complied with the policy. We expect that in future years this kind of audit trail will become a default.",
       "provenance": "live_html",
       "stance_tags": [
@@ -4662,6 +5895,40 @@
       },
       "related_models": [
         "M4"
+      ]
+    },
+    {
+      "id": "santoleri-2026-llm-assisted-proposal-writing-horizon-europe",
+      "title": "LLM-assisted proposal writing in competitive R&D funding: Evidence from Horizon Europe",
+      "authors": "Pietro Santoleri, Francesco Rentocchini, Francesco Lelli",
+      "year": 2026,
+      "date": "2026-03-18",
+      "venue": "JRC Working Papers on Territorial Modelling and Analysis",
+      "source_type": "preprint",
+      "discipline_scope": "cross_disciplinary",
+      "doi": null,
+      "arxiv_id": null,
+      "pmid": null,
+      "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC146131",
+      "open_access": true,
+      "pipeline_stages": [
+        "writing",
+        "submission_triage"
+      ],
+      "summary": "A European Commission working paper on 29,228 Horizon Europe proposals from 2021 to 2024 that involve private firms. A word-frequency method estimates that the share of LLM-modified text in proposal abstracts, about 5% before ChatGPT, rose to about 40% by the end of 2024. The estimated share was higher for younger firms, firms without patents and firms in countries with lower English proficiency. Proposals in the top fifth for estimated LLM share were funded less often and scored lower than those in the bottom fifth, but among 754 projects that were resubmitted, adopting LLM-assisted writing showed no detectable effect on outcomes; that comparison rests on 26 projects that switched. The sample excludes the pillar that holds European Research Council and Marie Skłodowska-Curie grants, the LLM measure uses only proposal abstracts, and two of the three authors work for the Commission's Joint Research Centre.",
+      "verbatim_excerpt": "However, analyses exploiting repeated submissions of the same proposals do not indicate that adopting LLM-assisted writing causally worsens evaluation results.",
+      "provenance": "fulltext_pdf",
+      "stance_tags": [
+        "empirical_signal",
+        "grant-funding",
+        "language-barriers",
+        "corpus_estimation"
+      ],
+      "positions": {
+        "F4": 1
+      },
+      "related_models": [
+        "M3"
       ]
     },
     {
@@ -5582,6 +6849,41 @@
       },
       "related_models": [
         "M7"
+      ]
+    },
+    {
+      "id": "maupin-2025-redundant-publications-generative-ai-era",
+      "title": "Dramatic increases in redundant publications in the Generative AI era",
+      "authors": "Danny Maupin, Tulsi Suchak, Adrian Barnett, Matt Spick",
+      "year": 2025,
+      "date": "2025-12-09",
+      "venue": "BMC Medicine",
+      "source_type": "empirical_study",
+      "discipline_scope": "biomed_lifesci",
+      "doi": "10.1186/s12916-025-04569-y",
+      "arxiv_id": null,
+      "pmid": "41361882",
+      "url": "https://doi.org/10.1186/s12916-025-04569-y",
+      "open_access": true,
+      "pipeline_stages": [
+        "submission_triage",
+        "post_pub_audit"
+      ],
+      "summary": "Among PubMed papers from 2021 to July 2025 that analyze the US NHANES health survey, the authors identified 411 redundant publications: papers testing the same exposure against the same outcome in the same population, across 156 pairings. There were 3 in 2021, 12 in 2022 and 198 in 2024, while all NHANES papers roughly doubled (2,535 in 2022 to 5,182 in 2024); one association was published six times within a year, and five journals carried 44% of the 411. The study did not measure AI use in these papers, and the authors link the rise to generative AI because of when it began. They see no plausible explanation other than contract cheating, while noting that this is hard to prove for single papers and that duplicates can arise innocently. In a separate test, three manuscripts the authors made by having language models rewrite redundant papers, with about two hours of manual correction each, scored 14–26% overall similarity in iThenticate, with no single source above the usual 5% warning level.",
+      "verbatim_excerpt": "Our search identified 411 redundant publications across 156 unique exposure–outcome pairings; for example, the association between oxidative balance score and chronic kidney disease using NHANES data was published six times in 1 year.",
+      "provenance": "europepmc_fulltext",
+      "stance_tags": [
+        "open-data-exploitation",
+        "paper-mills",
+        "formulaic-biomed-slop",
+        "timing-association"
+      ],
+      "positions": {
+        "F4": -1,
+        "F7": -1
+      },
+      "related_models": [
+        "M2"
       ]
     },
     {

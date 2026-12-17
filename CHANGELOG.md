@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.4 — 17 December 2026
+
+- 36 new sources (230 in total), each added after its full text was read:
+  - Public AI checks of published papers: two public screens for random-number output in published papers' data (Blacklight; the Metascience Observatory), and AI audits of economics and astrophysics papers published on a personal website.
+  - Peer review and grant review: AI-modified text in Nature Communications review files; correlated errors in panels of language-model reviewers; language models scoring 2,267 UK grant proposals; score distributions in EU postdoctoral fellowship evaluation, 2018–2025; a survey experiment on how researchers judge AI-assisted evaluation; a UK funding call that re-reviewed proposals its AI triage had rejected; the NeurIPS 2026 chairs' reports on the main track and the position paper track; ICML's reviewer policy for 2027; PLOS Medicine's AI policies; the Canadian funders' guidance; a retraction over a hidden prompt; LLM-assisted proposal writing in Horizon Europe.
+  - Citations and integrity: failing DOIs across 10.3 million references in social-science journals; 411 redundant NHANES papers.
+  - Writing and disclosure: detector results for rheumatology abstracts; marker words in astrophysics preprints; arXiv submission growth outside computer science; declared AI use under Frontiers' mandatory form; Oxford University Press's survey on disclosure; the JAMA Network editors' updated guidance for authors; a Comment on LLM-assisted writing in health informatics; a rapid review of how AI use is reported.
+  - Mathematics, physics and agent-written papers: the Physical Review Letters editorial on selectivity; the AI policies of the American Physical Society and the London Mathematical Society; OpenAI's release and partial withdrawal of 722 mathematics manuscripts; an AI-only conference track; a reproduction agent tested on errors students had found; the Lean FRO and Mathlib Initiative's certification of a Lean library presented by its author as a proof of the Riemann Hypothesis.
+  - Sector-wide: version 5 of the COPE, DOAJ, OASPA and WAME principles; the ERC and Science Europe workshop report on research evaluation.
+- A ninth measured shift, SW9, on public AI checks of published papers. The README and citation file now say nine measured shifts.
+- Measured shifts SW1 and SW3 to SW8 extended with the new evidence; their headlines are unchanged.
+- Proposed models: M1, M2, M3, M4, M6 and M7 list new pilots, rules or failure modes. The NeurIPS 2026 position paper track figures in M2 now follow the chairs' December report (177 desk rejections, 18 overturned on appeal).
+- The ICML 2026 trial record notes the policy ICML adopted for 2027, and the June record on the NeurIPS position paper track gives the final counts.
+- Labels: OUP, LMS, APS, COPE et al., Canadian funders and Lean FRO & Mathlib have their own labels; Lu et al. (2026) now runs a, b, c, and Handmer (2026) carries a, b.
+
 ## 1.3 — 2 December 2026
 
 - 26 new sources (194 in total), each added after its full text was read:

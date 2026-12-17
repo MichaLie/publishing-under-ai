@@ -80,6 +80,7 @@ SHOCK_FIGURES = {
     "SW6": ("12% – 21%", "Classifier-flagged reviews, three corpora"),
     "SW7": ("53–96% · 26/30", "Bounded RCT & editor-pair tests"),
     "SW8": ("53.7% → 81.5%", "LLM auditor with logs + code added"),
+    "SW9": ("372 of 419", "Papers past an AI screen not yet reviewed by a person (17 Dec 2026)"),
 }
 
 GENRE_GROUPS = {
@@ -194,6 +195,18 @@ def short_cite(src: dict, compact_year: bool = False) -> str:
         return f"EDP Sciences {yr_fmt}"
     if authors.startswith("Royal Society"):
         return f"Royal Society {yr_fmt}"
+    if authors.startswith("Oxford University Press"):
+        return f"OUP {yr_fmt}"
+    if authors.startswith("London Mathematical Society"):
+        return f"LMS {yr_fmt}"
+    if authors.startswith("American Physical Society"):
+        return f"APS {yr_fmt}"
+    if authors.startswith("Lean FRO"):
+        return f"Lean FRO & Mathlib {yr_fmt}"
+    if authors.startswith("Committee on Publication Ethics"):
+        return f"COPE et al. {yr_fmt}"
+    if authors.startswith("Canadian Institutes of Health Research"):
+        return f"Canadian funders {yr_fmt}"
     if authors.startswith("American Journal of Political Science"):
         return f"AJPS Editors {yr_fmt}"
     if authors.lower() == "editorial":
@@ -1038,6 +1051,11 @@ section.block {{
   color: var(--body);
   line-height: 1.54;
 }}
+@media (min-width: 961px) {{
+  .sw-grid > .sw-card:last-child:nth-child(odd) {{ grid-column: 1 / -1; }}
+  .sw-grid > .sw-card:last-child:nth-child(odd) p {{ columns: 2; column-gap: 32px; }}
+}}
+@media (max-width: 480px) {{ .sw-top {{ flex-wrap: wrap; }} }}
 .chip-row {{
   display: flex;
   flex-wrap: wrap;
@@ -1910,7 +1928,7 @@ footer.foot {{
       </div>
       <div class="prov-card">
         <h3>How to cite</h3>
-        <p>Liegertová M. <em>Publishing Under AI (2025–2026)</em>. Version 1.3, 2026. https://michalie.github.io/publishing-under-ai/</p>
+        <p>Liegertová M. <em>Publishing Under AI (2025–2026)</em>. Version 1.4, 2026. https://michalie.github.io/publishing-under-ai/</p>
       </div>
     </div>
   </section>
@@ -2113,7 +2131,7 @@ document.addEventListener('keydown', (e) => {{
     n_2025_2026 = sum(1 for s in sources if int(s.get("year", 0)) >= 2025)
     export_payload = {
         "title": "Publishing Under AI (2025–2026)",
-        "version": "1.3",
+        "version": "1.4",
         "position_scale": "-2 argues for pole_a (the more cautious side: keep or tighten human control); +2 argues for pole_b (lets AI in or opens up the system); ±1 leans that way or mainly supplies evidence for it; 0 addresses the question without taking a side.",
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "counts": {
